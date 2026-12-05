@@ -1,0 +1,55 @@
+{
+  "note": "R5 视觉 Gate judge 终验（三轮：round1 K-7 facade/R2/R3 初始判定 pass；round2 修 rim 附着/盘面亮度/树冠轮生叶裙后 R1/R4/T50/T20/T5 复判；round3 材质改动后 R2/R3 复判。所有判定均基于当前构建的截图。）",
+  "timestamp": "2026-09-17T22:15:38.761Z",
+  "shots": {
+    "r5-radar-R1-clear-front": {
+      "verdict": "pass",
+      "round": 2,
+      "notes": "rim 贴合盘缘描轮廓；亮面/rim 高于天空≥1档；馈源分离；2 支撑臂可辨；无 emissive 发光"
+    },
+    "r5-radar-R2-clear-side": {
+      "verdict": "pass",
+      "round": 3,
+      "notes": "亮白盘面高于天空 1+ 档；2+ 支撑臂；馈源偏离盘面；rim 无悬浮；哑光无 glow"
+    },
+    "r5-radar-R3-backlight": {
+      "verdict": "pass",
+      "round": 3,
+      "notes": "背光盘体暗（允许）；rim 连续光轮廓贴合碗缘，剪影可读；馈源/毂分离"
+    },
+    "r5-radar-R4-storm": {
+      "verdict": "pass",
+      "round": 2,
+      "notes": "暴风雪下剪影一瞥可读；rim 附着；亮缘对暗风暴天对比更强；无发光"
+    },
+    "r5-tree-T50": {
+      "verdict": "pass",
+      "round": 2,
+      "notes": "层裙剪影带层隙与阶梯缺口，轮廓种类明显（高度/层叶/倾斜/枯木）"
+    },
+    "r5-tree-T20": {
+      "verdict": "pass",
+      "round": 2,
+      "notes": "20m 层结构清晰；风弯（倾斜+叶偏移）与直立可区分；无穿插"
+    },
+    "r5-tree-T5": {
+      "verdict": "pass",
+      "round": 2,
+      "notes": "5m 三层轮生叶裙可见，平面着色块面；树干与叶层无穿插/z-fight"
+    },
+    "r5-k7-facade": {
+      "verdict": "pass",
+      "round": 1,
+      "notes": "读作工业前哨而非素盒：雪檐压顶、中央防爆门+雨棚、管排/桥架栏杆、设备盒、高塔；几何+明度独立支撑识别"
+    }
+  },
+  "gates": {
+    "G18_radar": true,
+    "G19_trees": true,
+    "G20_heroRoom": true
+  },
+  "buildHash": "980ba10643b706870900d55a1a8d226494b5dfdb98e02e7be5d75ac6ecbd5235",
+  "buildHashShort": "980ba10643b7",
+  "toolVersion": "R6.0",
+  "command": "judge 三轮终验（R6 复判 12 张）"
+}

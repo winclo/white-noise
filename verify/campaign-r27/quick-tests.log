@@ -1,0 +1,498 @@
+
+> white-noise@0.1.0 test
+> node tools/test-all.mjs quick
+
+{
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "失联的补给线",
+      "routeM": 487,
+      "maxLegM": 133,
+      "sites": 5,
+      "enemies": 6,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 42
+    },
+    {
+      "chapter": 2,
+      "title": "哨兵之眼",
+      "routeM": 555,
+      "maxLegM": 226,
+      "sites": 4,
+      "enemies": 12,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 78
+    },
+    {
+      "chapter": 3,
+      "title": "错误的归航",
+      "routeM": 461,
+      "maxLegM": 123,
+      "sites": 5,
+      "enemies": 12,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 68
+    },
+    {
+      "chapter": 4,
+      "title": "仿声者",
+      "routeM": 486,
+      "maxLegM": 134,
+      "sites": 4,
+      "enemies": 7,
+      "patrol": 2,
+      "alarmExtra": 2,
+      "holdSeconds": 24
+    },
+    {
+      "chapter": 5,
+      "title": "深钻计划",
+      "routeM": 474,
+      "maxLegM": 131,
+      "sites": 4,
+      "enemies": 13,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 88
+    },
+    {
+      "chapter": 6,
+      "title": "最后的静默",
+      "routeM": 644,
+      "maxLegM": 131,
+      "sites": 5,
+      "enemies": 19,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 86
+    }
+  ],
+  "failures": []
+}
+
+=== [campaign] test/campaign.test.js test/chapters.test.js ===
+FLOW M1
+FLOW M2
+FLOW M3
+FLOW M4
+FLOW M5
+FLOW M6
+FLOW M7
+FLOW M8
+FLOW M9
+FLOW M10
+FLOW M11
+FLOW M12
+FLOW M13
+FLOW M14
+FLOW M15
+FLOW M16
+FLOW M17
+FLOW M18
+FLOW M19
+FLOW M20
+FLOW M21
+FLOW M22
+FLOW M23
+FLOW M24
+FLOW M25
+FLOW M26
+FLOW M27
+FLOW M28
+FLOW M29
+FLOW M30
+✔ six chapters: 30 missions, one active chain, all interactions share exact target coordinates (1325.416ms)
+✔ interaction and clear gates reject future, remote and empty-room completion (1229.668584ms)
+✔ defense pauses away, survives reload and cannot finish with attackers alive (2320.5345ms)
+✔ stealth has a recoverable alarm branch and changes east-wing reinforcements (2432.260584ms)
+✔ v1 save migration retains equipment, advances to same chapter and keeps original snapshot (1.898208ms)
+✔ regional defense uses live AI movement with finite state and bounded spawns (1197.057083ms)
+✔ all 30 mission transitions: actual interaction API, finite encounters, saved defense clocks and only one finale (9383.895917ms)
+✔ chapter layout: each has 4+ regions, finite authored encounters and mandatory rest (0.483375ms)
+✔ every checkpoint and explicit guard spawn is collision-free (1318.119583ms)
+✔ late death returns to local checkpoint and keeps mission progress (1241.955209ms)
+✔ platform skirts have no vertical discontinuity along the core approach (0.796292ms)
+✔ all new regional supply caches have a reachable interaction apron (1182.759834ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17938.837542
+
+=== [core] test/unit.test.js test/ai.test.js test/world.test.js test/r2.test.js ===
+✔ A1 禁透视：墙后静立 10 秒不得被发现 (1287.364084ms)
+✔ A2 视野角：感知函数直测 + 行为时间差 (1293.276791ms)
+✔ A3 听觉：枪声半径内调查、半径外无视、墙衰减 (1256.590209ms)
+✔ A4 失去目标后搜索：交战→目标脱离→search→回巡逻 (1377.314916ms)
+✔ A5 LOD：远处休眠不漂移，中距巡逻持续 (1214.636125ms)
+✔ A6 友军反应：友军阵亡，附近单位前往调查 (1239.653958ms)
+✔ N1 输入契约：前进→速度/朝向；开火→弹药+事件；换弹计时 (3790.632ms)
+✔ N2 导航 fixture：起点→控制台（不 teleport/不超时/到达交互距离/无振荡） (1326.238167ms)
+✔ N3 暴风雪战术：同路径 clear vs storm 探测距离显著不同 + 声音掩蔽 + 确定性 (7529.699667ms)
+✔ B3 潜行：蹲伏显著延长暴露时间 / 缩短暴露距离 (5136.126917ms)
+✔ T1 RNG：命名流确定性与可用性 (0.546959ms)
+✔ T2 地形：确定性 / 整平板 / 河道 / 边界山脊 (0.495125ms)
+✔ T3 碰撞：射线遮挡与移动滑墙 (1294.49675ms)
+✔ T4 弹道：命中/遮挡/衰减/爆头 (1274.399542ms)
+✔ T5 移动：奔跑速度 / 蹲速 / 跳跃 (3859.255584ms)
+✔ T6 武器：弹匣/换弹/霰弹弹丸/散布锥 (3831.822084ms)
+✔ T7 天气：确定性 / 连续性 / 暴风雪间隔 / 预报 (259.97975ms)
+✔ SLED1 雪橇：Ctrl+前 → 24.8 m/s，松开回落 (1337.608459ms)
+✔ SLED2 雪橇禁射击；蹲伏优先于雪橇 (1251.339917ms)
+✔ SLED3 室内禁雪橇 (1278.489166ms)
+✔ SNIPER1 狙击 110 伤害一击秒杀无人机（8m 悬停） (1182.099583ms)
+✔ W1 存档：encode/decode 往返一致 + 版本守卫 + 会话恢复 (2601.607541ms)
+✔ W2 设施：雷达恢复解锁预报；供电解锁 S-2 (1268.422916ms)
+✔ W3 任务进度：旧设施旗标不能跳过新的任务链 (1197.739625ms)
+✔ W4 章节区域不被随机压力重新占领；后续章节不提前刷军队 (1209.523833ms)
+✔ W5 新任务实际交互与补给消耗 (1142.393292ms)
+✔ W6 天气预报：雷达恢复前后的信息差异（信息即奖励） (1134.397958ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26432.99425
+
+=== [pp] test/pp.test.js test/perception-bot.test.js ===
+✔ H1: 听到声音后原地转 180°，记忆 absoluteBearing 不变 (1191.13375ms)
+✔ H2: 同一声音事件重复 tick，记忆不得随 yaw 漂移 (1170.323042ms)
+✔ H3: 声音记忆 point 是世界坐标点（bucket 中点推算），重复观察不漂移 (1231.556083ms)
+✔ H4: damageFrom 只给 8 扇区——正后受击 → sector 0（rear），无精确方位泄露 (1243.934792ms)
+✔ H5: P-BOT TRACE 只含感知输出/记忆/意图/自身输入（无 ground truth 字段） (1247.667875ms)
+✔ H6: PerceptionBot 记忆/源码静态审计——无 ground truth 通道 (0.451542ms)
+✔ H7: 感知测试文件分层审计——fixtures/pp/k-gates 无 IntegrationBot 特权 (1.973791ms)
+✔ PP1: yaw=0 目标北方 → approx pos 在北方（z 减小） (1193.61875ms)
+✔ PP2: yaw=90° 同目标 → approx pos 仍在正确世界象限 (1177.504583ms)
+✔ PP3: yaw=180° 目标南方 → approx pos 在南方（z 增大） (1235.087875ms)
+✔ PP4: 误差幅度只应用一次（10 次调用 distM 波动 ≤ ±8%） (1247.239458ms)
+✔ PP5: 墙后目标 vision() 完全不存在 (1254.453167ms)
+✔ PP6: vision 输出禁止真实坐标/距离 float (1187.8035ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7336.788209
+
+=== [fixtures] test/fixtures.test.js ===
+✔ F1 开放地单敌：感知→交战→击倒 (1209.858833ms)
+✔ F2 遮挡+听觉调查：声源固化→绕障→LOS→交战（vision 前 0 fire） (1232.730792ms)
+✔ F3 目标消失：记忆搜索（不凭真值重锁定） (1260.140042ms)
+✔ F4 背后受击：8 扇区→转向→vision→精确交战（vision 前 0 fire） (1238.955833ms)
+✔ F5 暴风雪感知 sweep：median 检测距离缩短 ≥25% + 听觉误差增大 (2388.787292ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7373.152208
+
+=== [r8] test/e2e-mainline.test.js test/save-reload.test.js test/death-respawn.test.js test/input-combos.test.js test/kspace.test.js ===
+✔ DEATH-RESPAWN tundra: 死亡 → 重生 → 状态一致 (1212.931583ms)
+✔ DEATH-RESPAWN forest: 死亡 → 重生 → 状态一致 (1264.048375ms)
+✔ DEATH-RESPAWN k7-door: 死亡 → 重生 → 状态一致 (1292.180334ms)
+✔ DEATH-RESPAWN k7-inside: 死亡 → 重生 → 状态一致 (1242.242917ms)
+✔ DEATH-RESPAWN mission-c3: 死亡 → 重生 → 状态一致 (1275.27775ms)
+✔ DEATH-RESPAWN respawn-safe: 营地重生点到敌人距离 ≥ 安全值（不到枪口） (1232.118875ms)
+WALK M1:s1 2.3
+WALK M1:s2 81.0
+WALK M1:s3 8.7
+WALK M1:s4 4.5
+WALK M2:s1 131.9
+WALK M2:s2 0.0
+WALK M2:s3 31.2
+WALK M3:s1 90.4
+WALK M3:s2 6.2
+WALK M3:s3 9.1
+WALK M4:s1 20.3
+WALK M4:s2 0.0
+WALK M5:s1 89.3
+WALK M5:s2 8.7
+WALK M5:s3 0.0
+WALK M6:s1 59.3
+WALK M6:s2 26.0
+WALK M6:s3 5.8
+WALK M7:s1 70.3
+WALK M7:s2 0.0
+WALK M8:s1 115.7
+WALK M8:s2 1.1
+WALK M8:s3 3.0
+WALK M9:s1 22.3
+WALK M9:s2 10.5
+WALK M10:s1 224.0
+WALK M10:s2 11.6
+WALK M10:s3 0.0
+WALK M11:s1 49.4
+WALK M11:s2 13.8
+WALK M11:s3 5.8
+WALK M12:s1 69.6
+WALK M12:s2 4.5
+WALK M12:s3 0.0
+WALK M13:s1 121.0
+WALK M13:s2 1.5
+WALK M14:s1 101.7
+WALK M14:s2 13.7
+WALK M14:s3 0.0
+WALK M15:s1 69.5
+WALK M15:s2 4.6
+WALK M16:s1 40.9
+WALK M16:s2 22.2
+WALK M16:s3 9.0
+WALK M17:s1 117.1
+WALK M17:s2 9.2
+WALK M17:s3 4.7
+WALK M17:s4 0.0
+WALK M18:s1 76.5
+WALK M18:s2 4.7
+WALK M19:s1 132.6
+WALK M19:s2 3.0
+WALK M19:s3 5.6
+WALK M20:s1 17.3
+WALK M20:s2 0.0
+WALK M20:s3 37.9
+WALK M21:s1 1.5
+WALK M21:s2 25.5
+WALK M21:s3 27.6
+WALK M22:s1 18.0
+WALK M22:s2 1.3
+WALK M22:s3 0.0
+WALK M23:s1 104.6
+WALK M23:s2 13.5
+WALK M23:s3 0.0
+WALK M24:s1 128.5
+WALK M24:s2 22.9
+WALK M24:s3 2.9
+WALK M25:s1 104.6
+WALK M25:s2 17.1
+WALK M25:s3 0.0
+WALK M26:s1 129.3
+WALK M26:s2 5.3
+WALK M26:s3 0.0
+WALK M27:s1 117.6
+WALK M27:s2 11.8
+WALK M27:s3 27.2
+WALK M28:s1 104.1
+WALK M28:s2 10.5
+WALK M28:s3 21.8
+WALK M28:s4 40.1
+WALK M29:s1 39.3
+WALK M29:s2 17.1
+WALK M29:s3 0.0
+WALK M30:s1 0.0
+WALK M30:s2 0.0
+WALK M30:s3 113.0
+✔ six-chapter navigation: physical walking through every objective, door and exit (1990.779791ms)
+✔ COMBO sprint+reload: 疾跑中换弹 → 换弹完成且无卡死 (1307.0485ms)
+✔ COMBO sprint+switch: 疾跑中切枪 → 武器切换且仍在移动 (1263.04025ms)
+✔ COMBO ADS+switch / ADS+reload: 瞄准中切枪/换弹 → ADS 正常退出 (1282.414ms)
+✔ COMBO crouch+sprint: 蹲伏时 Shift 不触发 sprint（规则一致） (1230.365708ms)
+✔ COMBO interact during reload: 换弹中互动 → 两者独立完成 (1207.169292ms)
+✔ COMBO switch during reload: 换弹中切枪 → 挂起语义（已有 W6，此处验证状态不卡） (1257.035708ms)
+✔ COMBO fire during interact: 开火+互动同帧 → 射击结算且互动生效 (1239.007375ms)
+✔ COMBO Shift held across reload: Shift 全程按住 → 无永久 sprint/卡键 (1180.909416ms)
+✔ COMBO weapon visibility: 任意组合后武器模型不隐藏（equip 就绪即可见） (1164.195917ms)
+✔ K-SPACE-1/2: 首入公平 + 威胁建立 (1370.160542ms)
+✔ K-SPACE-3: 主轴 15m 内 ≥2 个可用掩体候选（≥1 full） (1256.259333ms)
+✔ SAVE-RELOAD S0: 全字段恢复一致 (2419.300417ms)
+✔ SAVE-RELOAD S0: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2334.937917ms)
+✔ SAVE-RELOAD S1: 全字段恢复一致 (2298.748583ms)
+✔ SAVE-RELOAD S1: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2295.687125ms)
+✔ SAVE-RELOAD S2: 全字段恢复一致 (2304.335833ms)
+✔ SAVE-RELOAD S2: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2388.63725ms)
+✔ SAVE-RELOAD S3: 全字段恢复一致 (2352.898084ms)
+✔ SAVE-RELOAD S3: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2567.262708ms)
+✔ SAVE-RELOAD S4: 全字段恢复一致 (2448.394166ms)
+✔ SAVE-RELOAD S4: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2393.543875ms)
+✔ SAVE-RELOAD S5: 全字段恢复一致 (2407.079791ms)
+✔ SAVE-RELOAD S5: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2308.470333ms)
+✔ SAVE-RELOAD S6: 全字段恢复一致 (2310.66025ms)
+✔ SAVE-RELOAD S6: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2359.70825ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 43464.246292
+
+=== [weapons] test/weapons-switch.test.js test/weapon-tac.test.js ===
+✔ WEAPON-TAC-1: 空匣切副武器显著快于原地换弹（B < A×0.6） (2407.578708ms)
+✔ WEAPON-EQUIP: 切枪 equip 时间内不能开火（就位时间存在且很短） (1354.02625ms)
+✔ WEAPON-ROLE: 两把武器角色差异成立（副武器切枪更快/主武器弹匣更大） (0.107875ms)
+✔ W1: 开局武器槽 = [ar, sg]，当前 = ar（槽位1） (1194.038125ms)
+✔ W2+W3: switchTo=槽位2武器（sg）→ active weapon 变 sg (1194.925625ms)
+✔ W4: HUD 槽位显示映射确定（weapon 名可从 weapons 表得出） (1350.795792ms)
+✔ W5: 切到 B 开一枪 → B mag-1、A mag 不变；切回 A（Digit1 语义） (1331.604ms)
+✔ W6: 换弹中切枪 → 语义 A（挂起换弹）：B 立即生效、状态不卡死、切回续换 (1285.6865ms)
+✔ W7: 不持有的武器 id 不得切枪（防静默吃键回归） (1193.835291ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7592.945333
+
+=== [viewmodel] test/viewmodel-assets.test.js ===
+✔ sg split preserves the imported surface and produces finite moving parts (34.027875ms)
+✔ sniper split preserves the imported surface and produces finite moving parts (23.114833ms)
+✔ authored glove skin retains normalised weights and finite grasp deformation (17.325167ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 128.478125
+
+=== [grenades] test/grenades.test.js ===
+✔ GRN1 投掷：弹药扣减 + 弹体生成 + 投掷事件 (1242.173917ms)
+✔ GRN2 引信爆炸：半径内敌人受 AoE 伤害并死亡掉落 (1223.397583ms)
+✔ GRN3 玩家自伤：近距爆炸减血且减半 (1236.18025ms)
+✔ GRN4 弹道：不穿地（反弹/贴地）且引信耗尽后清场 (1162.995417ms)
+✔ GRN5 声学：爆炸是半径 70m 的可听事件（AI 经 PP 合法感知） (1176.182459ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6089.398042
+
+=== [projectiles] test/projectiles.test.js ===
+✔ PJ1 无人机飞行高度：爬升到 8m+ 悬停，死亡后坠落 (1213.378666ms)
+✔ PJ2 飞行命中体：玩家朝 8m 高度的无人机射击可命中 (1169.068209ms)
+✔ PJ3 无人机投弹：战斗中近顶投下 ≤2 颗，落地爆炸伤玩家 (1214.256458ms)
+✔ PJ4 重装火箭：战斗中冷却发射，命中近身爆炸伤害 (1206.707917ms)
+✔ PJ5 敌方爆炸不误伤友军；远距玩家不受伤害 (1203.878916ms)
+✔ PJ6 弹道事件：玩家 muzzle→tracer 起点在枪口位（非视线轴心） (1149.189791ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7199.996792
+
+=== [review] test/review-regressions.test.js ===
+✔ 短距离地形射线返回真实交点；垂直射线命中圆柱顶面 (0.653166ms)
+✔ 读档后已调查线索和已取空弹药箱不再占用交互提示 (2411.534333ms)
+✔ 火箭撞墙爆炸且墙后玩家不受伤；无墙时可命中 (2340.821041ms)
+✔ 手榴弹自伤遵守墙体遮挡 (2403.193167ms)
+✔ 执行任务时重复敌方脚步不会永久打断导航 (1183.290208ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8381.277083
+
+=== [r14] test/r14.test.js ===
+✔ R14-1 狙击独立 7.62 弹池：AMMO_OF/弹仓 5/初始备弹 20/补给接线 (1216.25375ms)
+✔ R14-2 狙击伤害：≤220m 躯干一击致死（100hp 敌） (1308.401ms)
+✔ R14-3 开镜狙击 40m 追踪射击：两发内击杀 (2234.595542ms)
+✔ R14-4 命中物理反馈：轻装击退+踉跄，重装折减，冲量衰减 (3607.205ms)
+✔ R14-5 踉跄打断射击：staggerT>0 时不开新点射 (3325.296834ms)
+✔ R14-6 门楣雪檐不再穿墙：设施 AABB 内的 drift 必须贴地 (1393.492708ms)
+✔ R14-7 K-7 室内基准：地坪/门洞一致、屋顶遮雪、灯具净空 (1534.531125ms)
+✔ R14-8 遭遇增援波：交战持续超阈值 → 2 名增援 investigate 压向玩家 (2223.443042ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16897.604
+
+=== [r20] test/r20.test.js ===
+✔ finite defense waves use matching sentinel/hound/drone/heavy prototypes (1854.347416ms)
+✔ core reinforcements remain within playable terrain and outside collision (1712.49625ms)
+✔ simultaneous wave budget does not permit six attackers to accumulate (1656.908875ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5279.479084
+
+=== [cover] test/cover.test.js ===
+✔ COV1: full cover 面对 threat bearing → 真实 LOS 断开（感知级验证） (1559.869083ms)
+✔ COV2: cover 不得位于威胁同侧（遮挡侧几何 + LOS 双验证） (1681.448333ms)
+✔ COV3: cover 必须可导航抵达（nav 可走 + 路径存在） (2062.736458ms)
+✔ COV4: 不得在相邻掩体点间振荡（8s TTL 内保持同一选择） (1953.03075ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7326.178209
+
+=== [squad] test/squad.test.js ===
+FLANK detail: [{"seed":20260916,"initialSpread":33.7,"maxSpread":151.9,"delta":118.2,"moverMoved":35.2,"flanked":true},{"seed":20260923,"initialSpread":33.7,"maxSpread":118,"delta":84.3,"moverMoved":45.8,"flanked":true},{"seed":20260930,"initialSpread":33.7,"maxSpread":179.4,"delta":145.7,"moverMoved":61.7,"flanked":true},{"seed":20260937,"initialSpread":33.7,"maxSpread":179.9,"delta":146.2,"moverMoved":41.8,"flanked":true},{"seed":20260944,"initialSpread":33.7,"maxSpread":179.8,"delta":146.1,"moverMoved":55.8,"flanked":true}]
+✔ AI-FLANK-1: 固定房间 2v1 → 5 seed 中 ≥3 次形成包抄（夹角 +40° & mover 位移 ≥3m） (8091.267541ms)
+✔ AI-SUPPRESS-1: 近失弹压制 → 敌人射击延迟 + 失准 (1318.628833ms)
+✔ AI-SQUAD-ROLE: 两敌交战 → 角色 ANCHOR/MOVER 分配 + 有限共享 lastKnown (1205.648833ms)
+✔ AI-DIFF-FROZEN: 难度表与 R6 基线逐值一致（未为 bot 调整真人难度） (0.20825ms)
+✔ AI-ANIM: 敌人视觉状态与 AI 状态一致（静态检查：动画挂钩存在） (1.085ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10688.175459
+
+=== [reportmeta] test/report-meta.test.js ===
+✔ M1: 构造 STALE 证据（buildHash 不符）→ report exit≠0 (123.484541ms)
+✔ M2: 构造 Gate FAIL 证据（real-input latest 非全过）→ report exit≠0 (83.869375ms)
+✔ M3: 干净且绑定当前 build 的证据 → report exit=0 (85.528583ms)
+✔ M4: 旧 release build 不能被报告成锁定当前构建 (80.759584ms)
+✔ M5: 模型资源改变必须改变构建指纹 (1.95225ms)
+✔ M6: 视觉基础 Gate FAIL 必须让 report exit≠0 (77.68075ms)
+✔ M7: 实际测试组 FAIL 仍必须阻止报告通过 (73.8905ms)
+✔ M8: 性能启动失败且零采样不得假通过 (72.960417ms)
+✔ M9: 错误机位的高帧率采样不得通过报告 (76.776042ms)
+✔ PERF1: 游戏平均 80 FPS 不能把 110 FPS 门槛缩到 80 以下 (0.300166ms)
+✔ PERF2: 游戏帧尖峰不能自行证明共载并豁免失败 (0.069667ms)
+✔ PERF3: 真正的稳定 60 Hz 空白页只使 FPS 阻塞，不得通过 (0.052084ms)
+✔ PERF4: 空采样或错误场景即便有高 FPS 也失败 (0.061083ms)
+✔ PERF5: 达到明确门槛的有效场景通过，战斗采用 105 FPS 和 1% (0.051792ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 722.055375
+
+TOTAL=151 PASS=151 FAIL=0 SKIP=0 → PASS
+durations: quick=173.3s long=0.0s total=173.4s (toolVersion R9.1)
+(side evidence → test-totals-quick.json；release Gate 需 test:all)

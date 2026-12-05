@@ -1,0 +1,440 @@
+{
+  "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "buildHashShort": "2782a6b5d038",
+  "timestamp": "2026-09-26T00:24:28.520Z",
+  "command": "npm run perf",
+  "toolVersion": "R9.1",
+  "scenes": {
+    "camp": {
+      "avgFps": 93.1,
+      "p1Fps": 56.8,
+      "medianMs": 8.4,
+      "hist": {
+        "counts": {
+          "<9": 591,
+          "9-12": 73,
+          "12-18": 266,
+          "18-25": 0,
+          ">25": 1
+        },
+        "pct": {
+          "<9": 63.48,
+          "9-12": 7.841,
+          "12-18": 28.571,
+          "18-25": 0,
+          ">25": 0.107
+        },
+        "n": 931
+      },
+      "over25Pct": 0.107,
+      "valid": true,
+      "fixture": {
+        "expected": [
+          -2,
+          274
+        ],
+        "before": {
+          "pos": [
+            -2,
+            7,
+            274
+          ],
+          "hp": 100000,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 1.6999999999999988,
+          "nearbyEnemies": [],
+          "enemyShots": 0
+        },
+        "after": {
+          "pos": [
+            -2,
+            7,
+            274
+          ],
+          "hp": 100000,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 11.683333333333493,
+          "nearbyEnemies": [],
+          "enemyShots": 0
+        }
+      },
+      "simMsPerFrame": 0.077,
+      "renderMsPerFrame": 4.257,
+      "calls": 983,
+      "tris": 1423808
+    },
+    "tundra": {
+      "avgFps": 114,
+      "p1Fps": 59.5,
+      "medianMs": 8.3,
+      "hist": {
+        "counts": {
+          "<9": 979,
+          "9-12": 101,
+          "12-18": 60,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 85.877,
+          "9-12": 8.86,
+          "12-18": 5.263,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 1140
+      },
+      "over25Pct": 0,
+      "valid": true,
+      "fixture": {
+        "expected": [
+          0,
+          100
+        ],
+        "before": {
+          "pos": [
+            0,
+            -5.757476381773266,
+            100
+          ],
+          "hp": 100000,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 13.1666666666669,
+          "nearbyEnemies": [],
+          "enemyShots": 0
+        },
+        "after": {
+          "pos": [
+            0,
+            -5.757476381773266,
+            100
+          ],
+          "hp": 99891.4345947105,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 23.166666666666632,
+          "nearbyEnemies": [],
+          "enemyShots": 20
+        }
+      },
+      "simMsPerFrame": 0.098,
+      "renderMsPerFrame": 2.646,
+      "calls": 554,
+      "tris": 1043946
+    },
+    "facility": {
+      "avgFps": 101.3,
+      "p1Fps": 57.1,
+      "medianMs": 8.3,
+      "hist": {
+        "counts": {
+          "<9": 747,
+          "9-12": 99,
+          "12-18": 168,
+          "18-25": 0,
+          ">25": 2
+        },
+        "pct": {
+          "<9": 73.524,
+          "9-12": 9.744,
+          "12-18": 16.535,
+          "18-25": 0,
+          ">25": 0.197
+        },
+        "n": 1016
+      },
+      "over25Pct": 0.197,
+      "valid": true,
+      "fixture": {
+        "expected": [
+          300,
+          -31
+        ],
+        "before": {
+          "pos": [
+            300,
+            10.5,
+            -31
+          ],
+          "hp": 100000,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 23.83333333333326,
+          "nearbyEnemies": [
+            {
+              "id": "e_f1",
+              "state": "patrol"
+            },
+            {
+              "id": "e_f2",
+              "state": "patrol"
+            }
+          ],
+          "enemyShots": 23
+        },
+        "after": {
+          "pos": [
+            300,
+            10.5,
+            -31
+          ],
+          "hp": 99945,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 34.11666666666601,
+          "nearbyEnemies": [
+            {
+              "id": "e_f1",
+              "state": "search"
+            },
+            {
+              "id": "e_f2",
+              "state": "combat"
+            }
+          ],
+          "enemyShots": 30
+        }
+      },
+      "simMsPerFrame": 0.136,
+      "renderMsPerFrame": 2.903,
+      "calls": 539,
+      "tris": 1046041
+    },
+    "storm": {
+      "avgFps": 119.4,
+      "p1Fps": 106.4,
+      "medianMs": 8.3,
+      "hist": {
+        "counts": {
+          "<9": 1073,
+          "9-12": 114,
+          "12-18": 7,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 89.866,
+          "9-12": 9.548,
+          "12-18": 0.586,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 1194
+      },
+      "over25Pct": 0,
+      "valid": true,
+      "fixture": {
+        "expected": [
+          0,
+          100
+        ],
+        "before": {
+          "pos": [
+            0,
+            -5.757476381773266,
+            100
+          ],
+          "hp": 100000,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 36.799999999999194,
+          "nearbyEnemies": [
+            {
+              "id": "e_t1",
+              "state": "search"
+            },
+            {
+              "id": "e_t3",
+              "state": "search"
+            }
+          ],
+          "enemyShots": 31
+        },
+        "after": {
+          "pos": [
+            0,
+            -5.757476381773266,
+            100
+          ],
+          "hp": 99912,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 46.799999999998626,
+          "nearbyEnemies": [
+            {
+              "id": "e_t1",
+              "state": "combat"
+            },
+            {
+              "id": "e_t3",
+              "state": "combat"
+            }
+          ],
+          "enemyShots": 39
+        }
+      },
+      "simMsPerFrame": 0.076,
+      "renderMsPerFrame": 3.007,
+      "calls": 542,
+      "tris": 1023618
+    },
+    "combat": {
+      "avgFps": 104,
+      "p1Fps": 58.8,
+      "medianMs": 8.3,
+      "hist": {
+        "counts": {
+          "<9": 804,
+          "9-12": 80,
+          "12-18": 158,
+          "18-25": 1,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 77.085,
+          "9-12": 7.67,
+          "12-18": 15.149,
+          "18-25": 0.096,
+          ">25": 0
+        },
+        "n": 1043
+      },
+      "over25Pct": 0,
+      "valid": true,
+      "fixture": {
+        "expected": [
+          300,
+          -27.5
+        ],
+        "before": {
+          "pos": [
+            300,
+            10.5,
+            -27.5
+          ],
+          "hp": 100000,
+          "dead": false,
+          "shots": 0,
+          "visibility": "visible",
+          "simTime": 49.48333333333181,
+          "nearbyEnemies": [
+            {
+              "id": "e_f1",
+              "state": "combat"
+            },
+            {
+              "id": "e_f2",
+              "state": "combat"
+            }
+          ],
+          "enemyShots": 42
+        },
+        "after": {
+          "pos": [
+            300,
+            10.5,
+            -27.5
+          ],
+          "hp": 99846,
+          "dead": false,
+          "shots": 25,
+          "visibility": "visible",
+          "simTime": 59.499999999997904,
+          "nearbyEnemies": [
+            {
+              "id": "e_f1",
+              "state": "combat"
+            },
+            {
+              "id": "e_f2",
+              "state": "combat"
+            },
+            {
+              "id": "sq_k7",
+              "state": "investigate"
+            }
+          ],
+          "enemyShots": 60
+        }
+      },
+      "simMsPerFrame": 0.211,
+      "renderMsPerFrame": 2.877,
+      "calls": 598,
+      "tris": 1066862
+    }
+  },
+  "gates": {
+    "camp": {
+      "scene_valid": "PASS",
+      "avgFps_ge110": "FAIL",
+      "over25_le_0p5pct": "PASS"
+    },
+    "tundra": {
+      "scene_valid": "PASS",
+      "avgFps_ge110": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "facility": {
+      "scene_valid": "PASS",
+      "avgFps_ge110": "FAIL",
+      "over25_le_0p5pct": "PASS"
+    },
+    "storm": {
+      "scene_valid": "PASS",
+      "avgFps_ge110": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "combat": {
+      "scene_valid": "PASS",
+      "avgFps_ge105": "FAIL",
+      "over25_le_1pct": "PASS"
+    }
+  },
+  "protocol": "R25 fixed FPS thresholds; alive/location/combat fixture validation",
+  "sampleSeconds": 10,
+  "systemLoad": {
+    "load1": 2.9658203125,
+    "cpuN": 10
+  },
+  "blankBefore": {
+    "url": "about:blank",
+    "visibility": "visible",
+    "n": 193,
+    "avgFps": 120.0024870981782,
+    "stable60Pct": 0,
+    "over25Pct": 0
+  },
+  "device": {
+    "viewport": [
+      1280,
+      633
+    ],
+    "pixelRatio": 2,
+    "drawingBuffer": [
+      2560,
+      1266
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+  },
+  "blankAfter": {
+    "url": "about:blank",
+    "visibility": "visible",
+    "n": 192,
+    "avgFps": 119.32135976632901,
+    "stable60Pct": 0.5208333333333334,
+    "over25Pct": 0
+  },
+  "note": "Blank-page data are diagnostic. Product spikes do not prove external contention. FPS thresholds are never scaled by game performance.",
+  "verdict": "FAIL"
+}

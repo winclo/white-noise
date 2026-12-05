@@ -1,0 +1,71 @@
+{
+  "generator": "built-in image_gen",
+  "prompts": "art/r28/prompts.json",
+  "images": [
+    {
+      "id": "04-k7-base",
+      "source": "generated_images/exec-33d58046-b492-43ac-b60a-9564e61da4a3.png",
+      "path": "art/r28/concepts/04-k7-base.png"
+    },
+    {
+      "id": "01-south-valley",
+      "source": "generated_images/exec-0f792f7f-5f3c-4da7-a46a-45e318f59fcd.png",
+      "path": "art/r28/concepts/01-south-valley.png"
+    },
+    {
+      "id": "02-radar-highland",
+      "source": "generated_images/exec-4811f753-a271-4c41-8c23-39cd6d94875c.png",
+      "path": "art/r28/concepts/02-radar-highland.png"
+    },
+    {
+      "id": "03-northern-rail",
+      "source": "generated_images/exec-21a31c8a-fc75-4d59-87fd-1a320dbc6383.png",
+      "path": "art/r28/concepts/03-northern-rail.png"
+    },
+    {
+      "id": "11-first-person-arms",
+      "source": "generated_images/exec-01c3b12a-dd42-43f3-bb85-b98ba79e0812.png",
+      "path": "art/r28/concepts/11-first-person-arms.png"
+    },
+    {
+      "id": "05-drilling-network",
+      "source": "generated_images/exec-4bff5311-ab66-45f2-8e72-3c3ebc817188.png",
+      "path": "art/r28/concepts/05-drilling-network.png"
+    },
+    {
+      "id": "06-core-basin",
+      "source": "generated_images/exec-be59e8ed-9de3-43a4-90c8-77a21cd9ea0e.png",
+      "path": "art/r28/concepts/06-core-basin.png"
+    },
+    {
+      "id": "07-architecture-kit",
+      "source": "generated_images/exec-ccf8ec1d-c4b0-4816-be2b-10ab2f910aa6.png",
+      "path": "art/r28/concepts/07-architecture-kit.png"
+    },
+    {
+      "id": "08-ar-rifle",
+      "source": "generated_images/exec-3ae51dc0-41d6-4cc6-8d91-bccfa1d9babc.png",
+      "path": "art/r28/concepts/08-ar-rifle.png"
+    },
+    {
+      "id": "09-shotgun",
+      "source": "generated_images/exec-b634fb7c-1162-49c7-ad46-db9050819911.png",
+      "path": "art/r28/concepts/09-shotgun.png"
+    },
+    {
+      "id": "10-sniper",
+      "source": "generated_images/exec-ab6c95bf-664c-4e29-ae9e-9f5e48becc6d.png",
+      "path": "art/r28/concepts/10-sniper.png"
+    },
+    {
+      "id": "12-snow-ground",
+      "source": "generated_images/exec-6b179d6d-5d50-4924-b082-91c16f54f24a.png",
+      "path": "art/r28/concepts/12-snow-ground.png"
+    },
+    {
+      "id": "13-spruce-forest",
+      "source": "generated_images/exec-2678849a-8a72-46a6-97fc-efa51f206e9d.png",
+      "path": "art/r28/concepts/13-spruce-forest.png"
+    }
+  ]
+}

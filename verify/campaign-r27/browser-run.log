@@ -1,0 +1,54 @@
+{
+  "kind": "browser-visual-and-input-checks",
+  "errors": [],
+  "checks": [
+    {
+      "name": "intro returns to gameplay",
+      "pass": true
+    },
+    {
+      "name": "trusted E reads first briefing",
+      "pass": true
+    },
+    {
+      "name": "chapter route and journal visible",
+      "pass": true
+    },
+    {
+      "name": "broadcast shutdown extinguishes the anomaly landmark",
+      "pass": true
+    },
+    {
+      "name": "no runtime errors during all regional views",
+      "pass": true
+    },
+    {
+      "name": "review chapter selector shows five final-chapter missions",
+      "pass": true
+    }
+  ],
+  "shots": [
+    "chapter1-map.png",
+    "convoy.png",
+    "forestry.png",
+    "sawmill.png",
+    "weather.png",
+    "railyard.png",
+    "glacier.png",
+    "housing.png",
+    "listening.png",
+    "drillfield.png",
+    "quarry.png",
+    "pumping.png",
+    "frequency.png",
+    "isolation.png",
+    "extraction.png",
+    "chapter6-map.png"
+  ],
+  "renderer": {
+    "calls": 245,
+    "tris": 878530,
+    "geoms": 1240,
+    "tex": 105
+  }
+}

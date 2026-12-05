@@ -1,0 +1,1162 @@
+{
+  "buildHash": "cb841619d529aedae75aa1c231d6c1e2019c77171ef2bbe837273fe4f692da64",
+  "buildHashShort": "cb841619d529",
+  "timestamp": "2026-09-30T02:47:07.530Z",
+  "command": "node verify/art-r32/framing-probe.mjs",
+  "toolVersion": "R9.1",
+  "method": "white arm pixels after weapon depth occlusion; 800×450, 75° FOV; identical settled runtime poses",
+  "samples": {
+    "before": {
+      "upper": 0.285,
+      "fore": 0.245,
+      "poses": {
+        "ar-hip": {
+          "all": {
+            "percent": 5.469444444444444,
+            "centrePercent": 0.21969696969696967
+          },
+          "upper": {
+            "percent": 3.6655555555555552,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.062,
+                -0.25,
+                -0.43
+              ],
+              "elbow": [
+                -0.2761882418587164,
+                -0.260507493962043,
+                -0.3115179776501527
+              ],
+              "shoulder": [
+                -0.3030204564479277,
+                -0.2959004384603792,
+                -0.030000000000454163
+              ],
+              "upperLength": 0.2849999999999999,
+              "forearmLength": 0.24500000000000013,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.46925228894152354,
+              "elbowFlexDeg": 55.57510004833254,
+              "cameraWrist": [
+                0.021020456447927688,
+                -0.22409956153136762,
+                -0.6299999999985988
+              ],
+              "cameraElbow": [
+                -0.1931677854107887,
+                -0.2346070554958552,
+                -0.5115179776489683
+              ],
+              "cameraShoulder": [
+                -0.22,
+                -0.26999999999999996,
+                -0.22999999999999998
+              ],
+              "wristBendDeg": 16.83146586072508,
+              "cuffAreaRatio": 0.9895303806099923,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.01978966608350018,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 16.642817332059973,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.122,
+                -0.316,
+                -0.055
+              ],
+              "elbow": [
+                0.18691083169386194,
+                -0.43272821058450883,
+                0.1503925723646054
+              ],
+              "shoulder": [
+                0.07697954355207232,
+                -0.25590043845264193,
+                0.34499999999872055
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24499999999999994,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.40698746761533194,
+              "elbowFlexDeg": 79.94215647615911,
+              "cameraWrist": [
+                0.20502045644792768,
+                -0.29009956153910493,
+                -0.25499999999996054
+              ],
+              "cameraElbow": [
+                0.2699312881417896,
+                -0.4068277721278516,
+                -0.049607427637763574
+              ],
+              "cameraShoulder": [
+                0.16,
+                -0.22999999999999998,
+                0.14500000000000005
+              ],
+              "wristBendDeg": 8.879529138271343,
+              "cuffAreaRatio": 0.9970746241401448,
+              "sleeveSeamGap": 5.551115123125783e-17,
+              "gripSurfaceDistance": 0.01693098529759209,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.2875,
+                1.3299999999999996,
+                1.020000000000001,
+                0.4225
+              ],
+              "triggerPadDistance": 0.053095979772169656,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "ar-ads": {
+          "all": {
+            "percent": 5.814166666666667,
+            "centrePercent": 6.401515151515151
+          },
+          "upper": {
+            "percent": 4.1563888888888885,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.062,
+                -0.25,
+                -0.43
+              ],
+              "elbow": [
+                -0.23116861903131145,
+                -0.2910141152569233,
+                -0.25759112353265917
+              ],
+              "shoulder": [
+                -0.13435875641241318,
+                -0.3719127836901222,
+                -0.002036323254039102
+              ],
+              "upperLength": 0.28500000000000003,
+              "forearmLength": 0.24499999999999994,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.45083414363881846,
+              "elbowFlexDeg": 63.64207696710892,
+              "cameraWrist": [
+                -0.060017634085434195,
+                -0.14808721630987784,
+                -0.6334778071218419
+              ],
+              "cameraElbow": [
+                -0.2614101104202091,
+                -0.18910133156680112,
+                -0.500121469344296
+              ],
+              "cameraShoulder": [
+                -0.22,
+                -0.27,
+                -0.23
+              ],
+              "wristBendDeg": 34.409350430001965,
+              "cuffAreaRatio": 0.9562423339608136,
+              "sleeveSeamGap": 3.552713678800501e-15,
+              "gripSurfaceDistance": 0.01978966608350367,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 16.642817332083894,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.122,
+                -0.316,
+                -0.055
+              ],
+              "elbow": [
+                0.1014154519555348,
+                -0.4565995744008152,
+                0.14458215366138016
+              ],
+              "shoulder": [
+                0.3154654536250505,
+                -0.33191278369012217,
+                0.2855105078259986
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24500000000000008,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.3919559980036466,
+              "elbowFlexDeg": 84.91424548360058,
+              "cameraWrist": [
+                0.04176759178152176,
+                -0.21408721630987784,
+                -0.22835959252860397
+              ],
+              "cameraElbow": [
+                -0.019969608334909877,
+                -0.3546867907106931,
+                -0.03745312904427525
+              ],
+              "cameraShoulder": [
+                0.16000000000000003,
+                -0.23,
+                0.14499999999999996
+              ],
+              "wristBendDeg": 20.96799737545536,
+              "cuffAreaRatio": 0.9834938692065898,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.016930985297600957,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.2875,
+                1.3299999999999996,
+                1.020000000000001,
+                0.4225
+              ],
+              "triggerPadDistance": 0.05309597977216783,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "sg-hip": {
+          "all": {
+            "percent": 5.221388888888889,
+            "centrePercent": 0
+          },
+          "upper": {
+            "percent": 3.34,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.045,
+                -0.2801,
+                -0.4018
+              ],
+              "elbow": [
+                -0.2732862941024016,
+                -0.2822939661611228,
+                -0.3128868151651532
+              ],
+              "shoulder": [
+                -0.30475880916537845,
+                -0.29676913805395927,
+                -0.030000000000000054
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24499999999999994,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.45385872152298384,
+              "elbowFlexDeg": 62.382198567855944,
+              "cameraWrist": [
+                0.03975880916537847,
+                -0.25333086194604076,
+                -0.6017999999999999
+              ],
+              "cameraElbow": [
+                -0.1885274849370231,
+                -0.25552482810716354,
+                -0.5128868151651531
+              ],
+              "cameraShoulder": [
+                -0.21999999999999997,
+                -0.27,
+                -0.23
+              ],
+              "wristBendDeg": 13.510883985538658,
+              "cuffAreaRatio": 0.9932482913779692,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.014423092910882843,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 18.15010964156174,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.11,
+                -0.322,
+                0.001
+              ],
+              "elbow": [
+                0.16659680640990288,
+                -0.4739563716145412,
+                0.18466018248369293
+              ],
+              "shoulder": [
+                0.07524119083462154,
+                -0.2567691380539593,
+                0.345
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24499999999999988,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.3518511619489392,
+              "elbowFlexDeg": 97.17848546862963,
+              "cameraWrist": [
+                0.19475880916537847,
+                -0.29523086194604076,
+                -0.19899999999999995
+              ],
+              "cameraElbow": [
+                0.25135561557528135,
+                -0.44718723356058193,
+                -0.01533981751630703
+              ],
+              "cameraShoulder": [
+                0.16,
+                -0.23000000000000004,
+                0.14500000000000002
+              ],
+              "wristBendDeg": 19.227801571858386,
+              "cuffAreaRatio": 0.9862364893802607,
+              "sleeveSeamGap": 5.551115123125783e-17,
+              "gripSurfaceDistance": 0.018287944875601352,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.135,
+                0.8125000000000001,
+                0.4849999999999999,
+                0.35
+              ],
+              "triggerPadDistance": 0.034873867180493366,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "sg-ads": {
+          "all": {
+            "percent": 6.81361111111111,
+            "centrePercent": 6.277777777777778
+          },
+          "upper": {
+            "percent": 4.351388888888889,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.045,
+                -0.2801,
+                -0.4018
+              ],
+              "elbow": [
+                -0.24267927892853766,
+                -0.32044760157174523,
+                -0.2628036916688033
+              ],
+              "shoulder": [
+                -0.15385030213654916,
+                -0.4178957395881745,
+                -0.010141321539772596
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24499999999999997,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.42922322227144444,
+              "elbowFlexDeg": 72.07403292682386,
+              "cameraWrist": [
+                -0.06129585130030216,
+                -0.1322042604118256,
+                -0.604243105312488
+              ],
+              "cameraElbow": [
+                -0.2753257587206742,
+                -0.1725518619835708,
+                -0.4920456464418226
+              ],
+              "cameraShoulder": [
+                -0.22,
+                -0.2700000000000001,
+                -0.22999999999999998
+              ],
+              "wristBendDeg": 28.872810224978473,
+              "cuffAreaRatio": 0.9690806921029194,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.014423092910892773,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 18.1501096415482,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.11,
+                -0.322,
+                0.001
+              ],
+              "elbow": [
+                0.025682159720021552,
+                -0.45350517711898924,
+                0.18973762264430308
+              ],
+              "shoulder": [
+                0.2715560209574559,
+                -0.37789573958817446,
+                0.3124334144077889
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24500000000000008,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.3552681427054901,
+              "elbowFlexDeg": 96.18037124451637,
+              "cameraWrist": [
+                0.040179609578276904,
+                -0.17410426041182558,
+                -0.18474868241811873
+              ],
+              "cameraElbow": [
+                -0.06789358769525329,
+                -0.3056094375308148,
+                -0.008534118825945874
+              ],
+              "cameraShoulder": [
+                0.16000000000000003,
+                -0.23000000000000004,
+                0.14500000000000002
+              ],
+              "wristBendDeg": 30.26402498269377,
+              "cuffAreaRatio": 0.9654979022620227,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.01828794487560415,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.135,
+                0.8125000000000001,
+                0.4849999999999999,
+                0.35
+              ],
+              "triggerPadDistance": 0.03487386718048919,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "sniper-hip": {
+          "all": {
+            "percent": 5.151666666666667,
+            "centrePercent": 0.030303030303030304
+          },
+          "upper": {
+            "percent": 3.4547222222222222,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.042,
+                -0.274,
+                -0.429
+              ],
+              "elbow": [
+                -0.2560007858967459,
+                -0.27900157603334097,
+                -0.3098209419706726
+              ],
+              "shoulder": [
+                -0.3072300388797004,
+                -0.2963452801778988,
+                -0.030000000000000054
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.2449999999999999,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.47963244789146214,
+              "elbowFlexDeg": 50.51650149522712,
+              "cameraWrist": [
+                0.04523003887970042,
+                -0.24765471982210124,
+                -0.629
+              ],
+              "cameraElbow": [
+                -0.16877074701704547,
+                -0.2526562958554422,
+                -0.5098209419706725
+              ],
+              "cameraShoulder": [
+                -0.21999999999999997,
+                -0.27,
+                -0.23
+              ],
+              "wristBendDeg": 21.36879987189149,
+              "cuffAreaRatio": 0.9831408940228336,
+              "sleeveSeamGap": 1.7763568394002505e-15,
+              "gripSurfaceDistance": 0.0184395217069725,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 18.15010964154763,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.117,
+                -0.321,
+                0.023
+              ],
+              "elbow": [
+                0.18025542943785752,
+                -0.4773603772329571,
+                0.20069407158990868
+              ],
+              "shoulder": [
+                0.07276996112029958,
+                -0.2563452801778988,
+                0.345
+              ],
+              "upperLength": 0.285,
+              "forearmLength": 0.24500000000000002,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "reach": 0.3313918060763938,
+              "elbowFlexDeg": 103.00633981459063,
+              "cameraWrist": [
+                0.20423003887970043,
+                -0.29465471982210123,
+                -0.17699999999999996
+              ],
+              "cameraElbow": [
+                0.26748546831755793,
+                -0.4510150970550583,
+                0.0006940715899087235
+              ],
+              "cameraShoulder": [
+                0.16,
+                -0.23000000000000004,
+                0.14500000000000002
+              ],
+              "wristBendDeg": 21.343500126344846,
+              "cuffAreaRatio": 0.9829888510743228,
+              "sleeveSeamGap": 5.551115123125783e-17,
+              "gripSurfaceDistance": 0.02237692898922476,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.21750000000000003,
+                0.7,
+                0.3,
+                0.35
+              ],
+              "triggerPadDistance": 0.03617834316898445,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "upper": 0.255,
+      "fore": 0.245,
+      "poses": {
+        "ar-hip": {
+          "all": {
+            "percent": 2.981666666666667,
+            "centrePercent": 0
+          },
+          "upper": {
+            "percent": 1.281111111111111,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.062,
+                -0.25,
+                -0.43
+              ],
+              "elbow": [
+                -0.2700063000632584,
+                -0.27553447782340285,
+                -0.30308912743078387
+              ],
+              "shoulder": [
+                -0.2630204564479277,
+                -0.3059004384608017,
+                -0.050000000000247846
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.24499999999999988,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 0,
+              "reach": 0.4335136479171731,
+              "elbowFlexDeg": 59.78315826628629,
+              "cameraWrist": [
+                0.021020456447927688,
+                -0.2740995615313578,
+                -0.6299999999985988
+              ],
+              "cameraElbow": [
+                -0.1869858436153307,
+                -0.29963403935737914,
+                -0.5030891274299095
+              ],
+              "cameraShoulder": [
+                -0.18000000000000002,
+                -0.33,
+                -0.25
+              ],
+              "wristBendDeg": 19.920540466157355,
+              "cuffAreaRatio": 0.9853193323385564,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.019789666083501054,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 16.64281733208334,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.122,
+                -0.316,
+                -0.055
+              ],
+              "elbow": [
+                0.16690065760357203,
+                -0.39923896543394,
+                0.17100930418957122
+              ],
+              "shoulder": [
+                0.07697954355207232,
+                -0.2259004384528581,
+                0.33499999999810154
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.245,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 0,
+              "reach": 0.4027961922465084,
+              "elbowFlexDeg": 72.6818532922039,
+              "cameraWrist": [
+                0.20502045644792768,
+                -0.3400995615390951,
+                -0.25499999999996054
+              ],
+              "cameraElbow": [
+                0.24992111405149972,
+                -0.4233385269776983,
+                -0.02899069581210678
+              ],
+              "cameraShoulder": [
+                0.16,
+                -0.25,
+                0.13499999999999998
+              ],
+              "wristBendDeg": 1.4557567226942365,
+              "cuffAreaRatio": 0.99992152531137,
+              "sleeveSeamGap": 5.551115123125783e-17,
+              "gripSurfaceDistance": 0.016930985297592568,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.2875,
+                1.3299999999999996,
+                1.020000000000001,
+                0.4225
+              ],
+              "triggerPadDistance": 0.0530959797721147,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "ar-ads": {
+          "all": {
+            "percent": 4.292222222222223,
+            "centrePercent": 5.742424242424242
+          },
+          "upper": {
+            "percent": 2.772222222222222,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.062,
+                -0.25,
+                -0.43
+              ],
+              "elbow": [
+                -0.23876776304395309,
+                -0.29651727650645343,
+                -0.2668610992593765
+              ],
+              "shoulder": [
+                -0.1252211331102352,
+                -0.3819127836901222,
+                -0.055107066987168524
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.245,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 1,
+              "reach": 0.4024209306131857,
+              "elbowFlexDeg": 72.82693440318475,
+              "cameraWrist": [
+                -0.060017634085434195,
+                -0.14808721630987784,
+                -0.6334778071218419
+              ],
+              "cameraElbow": [
+                -0.2669098899784462,
+                -0.19460449281633127,
+                -0.5107719089835594
+              ],
+              "cameraShoulder": [
+                -0.2,
+                -0.28,
+                -0.28
+              ],
+              "wristBendDeg": 32.06563014208776,
+              "cuffAreaRatio": 0.961834880421369,
+              "sleeveSeamGap": 1.7763568394002505e-15,
+              "gripSurfaceDistance": 0.01978966608350367,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 16.642817332083894,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.122,
+                -0.316,
+                -0.055
+              ],
+              "elbow": [
+                0.10896720263699619,
+                -0.44345697876205414,
+                0.15382975065288035
+              ],
+              "shoulder": [
+                0.3133808546265895,
+                -0.3519127836901222,
+                0.2757301986787572
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.24500000000000005,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 1,
+              "reach": 0.38379528901234244,
+              "elbowFlexDeg": 79.74311364174262,
+              "cameraWrist": [
+                0.04176759178152176,
+                -0.21408721630987784,
+                -0.22835959252860397
+              ],
+              "cameraElbow": [
+                -0.014511515850816711,
+                -0.341544195071932,
+                -0.026834456108957905
+              ],
+              "cameraShoulder": [
+                0.15999999999999998,
+                -0.25,
+                0.135
+              ],
+              "wristBendDeg": 17.279808370681813,
+              "cuffAreaRatio": 0.9888455016777956,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.016930985297600957,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.2875,
+                1.3299999999999996,
+                1.020000000000001,
+                0.4225
+              ],
+              "triggerPadDistance": 0.05309597977216783,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "sg-hip": {
+          "all": {
+            "percent": 2.8919444444444444,
+            "centrePercent": 0
+          },
+          "upper": {
+            "percent": 1.0544444444444445,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.045,
+                -0.2801,
+                -0.4018
+              ],
+              "elbow": [
+                -0.26932803996448046,
+                -0.2970701159271947,
+                -0.30477451030212704
+              ],
+              "shoulder": [
+                -0.2647588091653785,
+                -0.30676913805398265,
+                -0.050000000000000044
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.24500000000000005,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 9.372871814860694e-29,
+              "reach": 0.4156542037924404,
+              "elbowFlexDeg": 67.5485711945907,
+              "cameraWrist": [
+                0.03975880916537847,
+                -0.3033308619460174,
+                -0.6017999999999999
+              ],
+              "cameraElbow": [
+                -0.18456923079910198,
+                -0.32030097787321204,
+                -0.504774510302127
+              ],
+              "cameraShoulder": [
+                -0.18,
+                -0.33,
+                -0.25
+              ],
+              "wristBendDeg": 16.139261609989205,
+              "cuffAreaRatio": 0.9903644094819654,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.014423092910882843,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 18.150109641549122,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.11,
+                -0.322,
+                0.001
+              ],
+              "elbow": [
+                0.1496518912604995,
+                -0.4380285876718848,
+                0.21310868525907478
+              ],
+              "shoulder": [
+                0.07524119083462154,
+                -0.22676913805398263,
+                0.33499999999999996
+              ],
+              "upperLength": 0.25499999999999995,
+              "forearmLength": 0.24499999999999997,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 9.372871814860694e-29,
+              "reach": 0.34904597387962605,
+              "elbowFlexDeg": 91.47527511868898,
+              "cameraWrist": [
+                0.19475880916537847,
+                -0.3452308619460174,
+                -0.19899999999999995
+              ],
+              "cameraElbow": [
+                0.23441070042587797,
+                -0.46125944961790216,
+                0.013108685259074826
+              ],
+              "cameraShoulder": [
+                0.16,
+                -0.25,
+                0.135
+              ],
+              "wristBendDeg": 7.798497112198286,
+              "cuffAreaRatio": 0.9977467139347203,
+              "sleeveSeamGap": 5.551115123125783e-17,
+              "gripSurfaceDistance": 0.018287944875601352,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.135,
+                0.8125000000000001,
+                0.4849999999999999,
+                0.35
+              ],
+              "triggerPadDistance": 0.03487386718053821,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "sg-ads": {
+          "all": {
+            "percent": 6.528888888888888,
+            "centrePercent": 6.669191919191919
+          },
+          "upper": {
+            "percent": 2.9250000000000003,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.045,
+                -0.2801,
+                -0.4018
+              ],
+              "elbow": [
+                -0.2467404177356433,
+                -0.326343970001967,
+                -0.27069966022048114
+              ],
+              "shoulder": [
+                -0.14050077139323813,
+                -0.4278957395881745,
+                -0.06231209907790594
+              ],
+              "upperLength": 0.25500000000000006,
+              "forearmLength": 0.24499999999999997,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 1,
+              "reach": 0.3823820247469912,
+              "elbowFlexDeg": 80.24730498543555,
+              "cameraWrist": [
+                -0.06129585130030216,
+                -0.1322042604118256,
+                -0.604243105312488
+              ],
+              "cameraElbow": [
+                -0.2783290420935377,
+                -0.1784482304137926,
+                -0.5004014502189553
+              ],
+              "cameraShoulder": [
+                -0.19999999999999998,
+                -0.2800000000000001,
+                -0.28
+              ],
+              "wristBendDeg": 27.418940551381475,
+              "cuffAreaRatio": 0.9720069911076508,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.014423092910892773,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 18.1501096415482,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.11,
+                -0.322,
+                0.001
+              ],
+              "elbow": [
+                0.03723536414273232,
+                -0.435012352581181,
+                0.2058377795540317
+              ],
+              "shoulder": [
+                0.27025967953125896,
+                -0.3978957395881745,
+                0.30251779547064106
+              ],
+              "upperLength": 0.25499999999999995,
+              "forearmLength": 0.24500000000000002,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 1,
+              "reach": 0.3497946671356971,
+              "elbowFlexDeg": 91.23528670617601,
+              "cameraWrist": [
+                0.040179609578276904,
+                -0.17410426041182558,
+                -0.18474868241811873
+              ],
+              "cameraElbow": [
+                -0.058525000476431374,
+                -0.28711661299300656,
+                0.008927872998418046
+              ],
+              "cameraShoulder": [
+                0.16000000000000003,
+                -0.25000000000000006,
+                0.13500000000000006
+              ],
+              "wristBendDeg": 25.416947686677027,
+              "cuffAreaRatio": 0.9759547039750823,
+              "sleeveSeamGap": 0,
+              "gripSurfaceDistance": 0.01828794487560415,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.135,
+                0.8125000000000001,
+                0.4849999999999999,
+                0.35
+              ],
+              "triggerPadDistance": 0.03487386718048919,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        },
+        "sniper-hip": {
+          "all": {
+            "percent": 2.7733333333333334,
+            "centrePercent": 0
+          },
+          "upper": {
+            "percent": 1.1058333333333332,
+            "centrePercent": 0
+          },
+          "arms": [
+            {
+              "side": "L",
+              "wrist": [
+                -0.042,
+                -0.274,
+                -0.429
+              ],
+              "elbow": [
+                -0.2519939618782688,
+                -0.29259170675462925,
+                -0.30417258147899545
+              ],
+              "shoulder": [
+                -0.2672300388797004,
+                -0.3063452801779222,
+                -0.050000000000000044
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.2449999999999999,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 9.372871814860694e-29,
+              "reach": 0.44205857933484294,
+              "elbowFlexDeg": 55.72596937318347,
+              "cameraWrist": [
+                0.04523003887970042,
+                -0.29765471982207786,
+                -0.629
+              ],
+              "cameraElbow": [
+                -0.16476392299856835,
+                -0.3162464265767071,
+                -0.5041725814789955
+              ],
+              "cameraShoulder": [
+                -0.18,
+                -0.33,
+                -0.25
+              ],
+              "wristBendDeg": 23.368059589107695,
+              "cuffAreaRatio": 0.9798445719045941,
+              "sleeveSeamGap": 1.7763568394002505e-15,
+              "gripSurfaceDistance": 0.01843952170697338,
+              "triggerAmount": 0,
+              "indexAngles": null,
+              "triggerPadDistance": null,
+              "thumbForeEndAngle": 18.15010964155057,
+              "visible": true
+            },
+            {
+              "side": "R",
+              "wrist": [
+                0.117,
+                -0.321,
+                0.023
+              ],
+              "elbow": [
+                0.1603433191085195,
+                -0.4422774700986779,
+                0.23141816603914675
+              ],
+              "shoulder": [
+                0.07276996112029958,
+                -0.22634528017792216,
+                0.33499999999999996
+              ],
+              "upperLength": 0.255,
+              "forearmLength": 0.24500000000000002,
+              "protraction": 0,
+              "bodyTurnDeg": 0,
+              "aim": 9.372871814860694e-29,
+              "reach": 0.3290285889157595,
+              "elbowFlexDeg": 97.72249527261161,
+              "cameraWrist": [
+                0.20423003887970043,
+                -0.34465471982207785,
+                -0.17699999999999996
+              ],
+              "cameraElbow": [
+                0.24757335798821994,
+                -0.46593218992075575,
+                0.031418166039146794
+              ],
+              "cameraShoulder": [
+                0.16,
+                -0.25,
+                0.135
+              ],
+              "wristBendDeg": 9.490036925010799,
+              "cuffAreaRatio": 0.9966612202430946,
+              "sleeveSeamGap": 5.551115123125783e-17,
+              "gripSurfaceDistance": 0.02237692898922476,
+              "triggerAmount": 0,
+              "indexAngles": [
+                0.21750000000000003,
+                0.7,
+                0.3,
+                0.35
+              ],
+              "triggerPadDistance": 0.036178343168944326,
+              "thumbForeEndAngle": null,
+              "visible": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

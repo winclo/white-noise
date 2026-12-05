@@ -1,0 +1,43 @@
+{
+  "releaseBuildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "releaseBuildHashShort": "2782a6b5d038",
+  "files": 121,
+  "frozenAt": "2026-09-26T00:34:02.037Z",
+  "toolVersion": "R9.1",
+  "evidence": {
+    "tests.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:29:05.743Z"
+    },
+    "real-input.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:28:10.892Z"
+    },
+    "perf.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:24:28.520Z"
+    },
+    "visual.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:31:47.065Z"
+    },
+    "sky.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:28:10.986Z"
+    },
+    "console.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:31:03.539Z"
+    },
+    "memory.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:31:03.557Z"
+    },
+    "mainline-perf.json": {
+      "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+      "timestamp": "2026-09-26T00:31:03.573Z"
+    }
+  },
+  "staleEvidence": [],
+  "verdict": "LOCKED"
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>GLB Orientation Probe</title>
+<style>body{margin:0;background:#202028;font:12px monospace;color:#fff}</style>
+</head>
+<body>
+<div id="label" style="position:fixed;top:4px;left:8px;z-index:9">loading…</div>
+<script src="/three.min.js"></script>
+<script>globalThis.WN = globalThis.WN || {}; WN.R = WN.R || {};</script>
+<script src="/src/render/glb.js"></script>
+<script>
+(async () => {
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setSize(1500, 500);
+  document.body.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.add(new THREE.AmbientLight(0xffffff, 0.7));
+  const dl = new THREE.DirectionalLight(0xffffff, 0.9); dl.position.set(2, 3, 4); scene.add(dl);
+  // axes: red X, green Y, blue Z — length 0.8
+  const axes = new THREE.Group();
+  const mk = (dir, color) => new THREE.ArrowHelper(dir, new THREE.Vector3(0,0,0), 0.8, color, 0.08, 0.04);
+  axes.add(mk(new THREE.Vector3(1,0,0), 0xff3333));
+  axes.add(mk(new THREE.Vector3(0,1,0), 0x33ff33));
+  axes.add(mk(new THREE.Vector3(0,0,1), 0x3366ff));
+  scene.add(axes);
+
+  const buf = await (await fetch('/assets/models/weapon/wn-hero-rifle.glb')).arrayBuffer();
+  const model = WN.R.glb.load(buf);
+  scene.add(model);
+  // normalize center
+  const box = new THREE.Box3().setFromObject(model);
+  const c = box.getCenter(new THREE.Vector3());
+  model.position.sub(c);
+  document.getElementById('label').textContent =
+    'RAW LOADED MODEL (node rotation applied). axes R=X G=Y B=Z | size ' +
+    ['x','y','z'].map((a,i)=>a+':' + (box.max.getComponent(i)-box.min.getComponent(i)).toFixed(2)).join(' ');
+
+  const cam = new THREE.PerspectiveCamera(40, 1, 0.01, 20);
+  const views = [
+    { name: 'FRONT  cam at +Z (screen: X right, Y up)',        pos: [0, 0, 3] },
+    { name: 'SIDE   cam at +X (screen: Z right? Y up)',        pos: [3, 0, 0] },
+    { name: 'TOP    cam at +Y (screen: X right, Z down)',      pos: [0, 3, 0.001] },
+  ];
+  function render() {
+    for (let i = 0; i < 3; i++) {
+      const v = views[i], x = i * 500;
+      cam.position.set(...v.pos); cam.lookAt(0, 0, 0);
+      renderer.setViewport(x, 0, 500, 500); renderer.setScissor(x, 0, 500, 500);
+      renderer.setScissorTest(true);
+      renderer.render(scene, cam);
+      const ctx = document.createElement('canvas').getContext('2d');
+    }
+  }
+  render();
+  // labels drawn as DOM overlays instead
+  views.forEach((v, i) => {
+    const d = document.createElement('div');
+    d.style.cssText = 'position:fixed;bottom:6px;z-index:9;background:#000a;padding:2px 8px';
+    d.style.left = (i * 500 + 8) + 'px';
+    d.textContent = v.name;
+    document.body.appendChild(d);
+  });
+  window.__ready = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白噪禁区 · R29 枪械与持枪手部</title>
+<style>
+:root{color-scheme:dark;--bg:#10181c;--panel:#1c282d;--line:#34434a;--text:#dde5e4;--muted:#9aaaae;--accent:#cfb47f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.7 system-ui,-apple-system,sans-serif}a{color:var(--accent);text-underline-offset:4px}header,main,footer{max-width:1680px;margin:auto;padding:26px 30px}header{border-bottom:1px solid var(--line)}small{color:var(--accent);letter-spacing:3px;font:11px monospace}h1{margin:8px 0;font-size:26px}h2{font-size:18px;margin:26px 0 10px}p{margin:8px 0;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:18px;margin-top:15px}.tabs{display:flex;gap:8px;margin-bottom:18px}button{font:inherit;cursor:pointer;color:var(--text);border:1px solid var(--line);background:var(--panel);padding:9px 18px;border-radius:3px}button[aria-pressed=true]{background:var(--accent);color:#172024}.pair,.hands,.targets{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0;min-width:0}img{width:100%;display:block;border:1px solid var(--line)}figcaption{padding:7px 0;color:var(--muted);font-size:12px}.image{position:relative}.tag{position:absolute;left:12px;top:12px;background:#0e1b22e8;padding:4px 10px;color:#f4f1e8;font-size:12px}.tag.new{background:#30443fe8}.notes{background:var(--panel);border-left:2px solid var(--accent);padding:15px 20px;margin:20px 0}.notes p:first-child{color:var(--text)}.evidence{font:12px/1.8 monospace;color:var(--muted)}video{width:100%;display:block;max-height:650px;background:#101519;border:1px solid var(--line)}.motion{max-width:1100px}.targets img{aspect-ratio:3/2;object-fit:contain;background:#182127}footer{border-top:1px solid var(--line);font-size:12px;color:var(--muted)}@media(max-width:800px){header,main,footer{padding:20px 14px}.pair,.hands,.targets{grid-template-columns:1fr}.tabs button{flex:1;padding:8px}h1{font-size:23px}}
+</style>
+<header><small>WHITE NOISE / VIEWMODEL 29</small><h1>枪械本体与持枪手部重建</h1><p>三枪结构 · 双手轮廓 · 实际瞄准与换弹动作</p><nav><a href="../">进入游戏</a><a href="review-r28.html">环境与 13 张目标图</a><a href="../ART-REVIEW-R29.md">本轮报告</a></nav></header>
+<main>
+<div class="tabs" aria-label="检查武器"><button data-gun="ar" aria-pressed="true">1 · AR-7</button><button data-gun="sg" aria-pressed="false">2 · M-12</button><button data-gun="sniper" aria-pressed="false">3 · LR-9</button></div>
+<div class="pair"><figure><div class="image"><a id="oldLink"><img id="old" alt="上一轮游戏实机持枪画面"></a><span class="tag">修改前 · R28</span></div><figcaption>同一营地持枪视角；任务提示显示有所不同。</figcaption></figure><figure><div class="image"><a id="newLink"><img id="new" alt="当前游戏实机持枪画面"></a><span class="tag new">修改后 · R29</span></div><figcaption>真实游戏截图，点击可查看完整尺寸。</figcaption></figure></div>
+<div class="notes"><p id="note"></p><p>仍需打磨：手套压褶和逐指接触、枪械表面历史感，以及完整的拉机柄与栓动操作。这些实机资产尚未达到 3A 英雄资产完成度。</p></div>
+<div class="evidence" id="evidence">读取本轮实际动作验收记录……</div>
+<h2>左右手近景</h2><p>中性照明下的实际运行模型，用于查看掌部、食指、虎口、袖口和枪身接触。</p><div class="hands"><figure><a id="leftLink"><img id="left" alt="当前左手握持近景"></a><figcaption>左手 · 支撑、包握与袖口</figcaption></figure><figure><a id="rightLink"><img id="right" alt="当前右手握持近景"></a><figcaption>右手 · 握把、食指与虎口</figcaption></figure></div>
+<h2>实际输入触发的动作</h2><div class="pair"><figure><a id="adsLink"><img id="ads" alt="实际输入触发的瞄准"></a><figcaption>瞄准</figcaption></figure><figure><a id="reloadLink"><img id="reload" alt="实际输入触发的换弹"></a><figcaption>换弹中间姿态</figcaption></figure></div>
+<figure class="motion"><video id="movie" controls preload="none" aria-label="实际换弹动作录像"></video><figcaption>点击播放：检查双手、弹匣、弹壳和护木的联动。</figcaption></figure>
+<h2>美术目标参考</h2><p>下方为上一轮生成的概念图。当前完成程度以上面的游戏实机画面为准。</p><div class="targets"><figure><a id="targetLink"><img id="target" alt="枪械目标概念图" loading="lazy"></a><figcaption>结构、轮廓与材质目标</figcaption></figure><figure><a href="../art/r28/concepts/11-first-person-arms.png" target="_blank"><img src="../art/r28/concepts/11-first-person-arms.png" alt="手臂与手套目标概念图" loading="lazy"></a><figcaption>手部与服装目标</figcaption></figure></div>
+</main><footer>2026-09-30 · 原创代码构建枪械部件，原创 Blender 手套资产。动作测试通过只说明覆盖的行为正常；美术完成度需按实机近景和连续动作判断。</footer>
+<script>
+const $=id=>document.getElementById(id);
+const notes={ar:'重建上下机匣、开孔护木、导轨、前握把、弹匣和枪托；补选择器、抛壳窗和紧固件，保留可透视的反射瞄具。',sg:'重建泵动霰弹枪的机匣、双管、肋状护木、握把、枪托和机械瞄具；护木独立滑动，左手随泵动，装填时显示弹壳。',sniper:'重建狙击枪的圆柱机匣、枪管、瞄准镜、镜环、枪栓柄、短弹匣和枪托；保留锁定瞄准后独立单击射击。'};
+const targets={ar:'08-ar-rifle',sg:'09-shotgun',sniper:'10-sniper'};
+function setImage(id,path){$(id).src=path;$(id+'Link').href=path;$(id+'Link').target='_blank';}
+function select(gun){document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gun===gun)));$('note').textContent=notes[gun];
+setImage('old','art-r29/before/'+gun+'-hip.png');setImage('new','art-r29/first-person/'+gun+'-hip.png');
+setImage('left','art-r29/studio/'+gun+'-L.png');setImage('right','art-r29/studio/'+gun+'-R.png');
+setImage('ads','art-r29/first-person/'+gun+'-ads.png');setImage('reload','art-r29/first-person/'+gun+'-reload-out.png');
+setImage('target','../art/r28/concepts/'+targets[gun]+'.png');$('movie').pause();$('movie').src='art-r29/first-person/'+gun+'-reload.mp4';$('movie').load();history.replaceState(null,'','#'+gun);}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>select(b.dataset.gun)));
+select(Object.keys(notes).includes(location.hash.slice(1))?location.hash.slice(1):'ar');
+fetch('art-r29/first-person/evidence.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(j=>{
+$('evidence').textContent=`构建 ${j.buildHashShort} · 动作检查 ${j.checks.filter(c=>c.pass).length}/${j.checks.length} · 截图 ${j.shots.length} · 录像 ${j.movies?.length??0} · 捕获错误 ${j.errors.length}${j.passed?'':' · 本次验收未通过'}`;
+}).catch(()=>$('evidence').textContent='动作验收记录暂不可读取，请查看本轮报告。');
+</script></html>

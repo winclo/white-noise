@@ -1,0 +1,39 @@
+{
+  "buildHash": "cb841619d529aedae75aa1c231d6c1e2019c77171ef2bbe837273fe4f692da64",
+  "buildHashShort": "cb841619d529",
+  "timestamp": "2026-09-30T02:55:52.096Z",
+  "passed": true,
+  "browserChecks": 41,
+  "browserPassed": 41,
+  "browserErrors": [],
+  "firstPersonShots": 18,
+  "studioShots": 27,
+  "movies": 3,
+  "tests": 27,
+  "testsPassed": 27,
+  "hashesMatch": true,
+  "missing": [],
+  "coverage": {
+    "ar": {
+      "before": 5.469444444444444,
+      "after": 2.981666666666667,
+      "reducedPercent": 45.48501777552056,
+      "upperBefore": 3.6655555555555552,
+      "upperAfter": 1.281111111111111
+    },
+    "sg": {
+      "before": 5.221388888888889,
+      "after": 2.8919444444444444,
+      "reducedPercent": 44.61350215459914,
+      "upperBefore": 3.34,
+      "upperAfter": 1.0544444444444445
+    },
+    "sniper": {
+      "before": 5.151666666666667,
+      "after": 2.7733333333333334,
+      "reducedPercent": 46.16628922678745,
+      "upperBefore": 3.4547222222222222,
+      "upperAfter": 1.1058333333333332
+    }
+  }
+}

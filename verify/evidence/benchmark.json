@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-09-22T17:34:27.760Z",
+  "gates": {
+    "G1": {
+      "score": 10,
+      "max": 10,
+      "chain": [
+        "muzzle",
+        "impact",
+        "casing",
+        "hitEnemy"
+      ],
+      "nearMissSuppressed": true,
+      "killOk": true
+    },
+    "G2": {
+      "score": 15,
+      "max": 15,
+      "doorSides": {
+        "R-1": "e",
+        "R-2": "e",
+        "G-1": "e",
+        "S-1": "s",
+        "S-3": "e",
+        "S-2": "n",
+        "T-1": "n"
+      },
+      "disjointOk": true,
+      "hallCovers": 106,
+      "entriesOk": true
+    },
+    "G3": {
+      "score": 15,
+      "max": 15,
+      "attributed": 5,
+      "checks": 5
+    },
+    "G4": {
+      "score": 15,
+      "max": 15,
+      "pursuit": true,
+      "decay": true,
+      "update": true,
+      "diag": {
+        "state": "investigate",
+        "pos": [
+          -7.7,
+          -4,
+          190.9
+        ],
+        "oldLK": "-60,-4.821654559836565,200",
+        "newLK": "30.719960621192104,-0.5563695680310019,220.0754521399037"
+      }
+    },
+    "G5": {
+      "score": 8,
+      "max": 10,
+      "samples": 23,
+      "sep": 23,
+      "spread": 22,
+      "roles": 2
+    },
+    "G6": {
+      "score": 20,
+      "max": 20,
+      "dClear": 28,
+      "dStorm": 8,
+      "rClear": 40,
+      "rStorm": 0,
+      "stormMul": 1.75,
+      "stormT": 490
+    },
+    "G7": {
+      "score": 10,
+      "max": 10,
+      "mC": 0.034,
+      "mS": 0.164
+    },
+    "G8": {
+      "score": 5,
+      "max": 5
+    }
+  },
+  "total": 98,
+  "max": 100
+}

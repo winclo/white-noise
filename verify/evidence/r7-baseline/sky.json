@@ -1,0 +1,237 @@
+{
+  "buildHash": "980ba10643b706870900d55a1a8d226494b5dfdb98e02e7be5d75ac6ecbd5235",
+  "buildHashShort": "980ba10643b7",
+  "timestamp": "2026-09-17T22:14:07.192Z",
+  "command": "node tools/sky-gate.mjs",
+  "toolVersion": "R6.0",
+  "shots": [
+    {
+      "file": "sky-clear-day-N.png",
+      "dir": "N",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-NE.png",
+      "dir": "NE",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-E.png",
+      "dir": "E",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-SE.png",
+      "dir": "SE",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-S.png",
+      "dir": "S",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-SW.png",
+      "dir": "SW",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-W.png",
+      "dir": "W",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-day-NW.png",
+      "dir": "NW",
+      "wx": "clear-day",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-N.png",
+      "dir": "N",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-NE.png",
+      "dir": "NE",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-E.png",
+      "dir": "E",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-SE.png",
+      "dir": "SE",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-S.png",
+      "dir": "S",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-SW.png",
+      "dir": "SW",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-W.png",
+      "dir": "W",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-clear-lowlight-NW.png",
+      "dir": "NW",
+      "wx": "clear-lowlight",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-N.png",
+      "dir": "N",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-NE.png",
+      "dir": "NE",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-E.png",
+      "dir": "E",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-SE.png",
+      "dir": "SE",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-S.png",
+      "dir": "S",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-SW.png",
+      "dir": "SW",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-W.png",
+      "dir": "W",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-light-NW.png",
+      "dir": "NW",
+      "wx": "light",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-N.png",
+      "dir": "N",
+      "wx": "storm",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-NE.png",
+      "dir": "NE",
+      "wx": "storm",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-E.png",
+      "dir": "E",
+      "wx": "storm",
+      "darkRatio": 0,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-SE.png",
+      "dir": "SE",
+      "wx": "storm",
+      "darkRatio": 0.0001,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-S.png",
+      "dir": "S",
+      "wx": "storm",
+      "darkRatio": 0.0001,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-SW.png",
+      "dir": "SW",
+      "wx": "storm",
+      "darkRatio": 0.0001,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-W.png",
+      "dir": "W",
+      "wx": "storm",
+      "darkRatio": 0.0001,
+      "artifact": false
+    },
+    {
+      "file": "sky-storm-NW.png",
+      "dir": "NW",
+      "wx": "storm",
+      "darkRatio": 0.0001,
+      "artifact": false
+    }
+  ],
+  "gates": {
+    "allClear": true,
+    "threshold": "sky 区(0.1-0.9 x 0.02-0.6) luminance<12（清屏纯黑）像素占比 <=2%；山脊剪影实测该桶 0%"
+  }
+}

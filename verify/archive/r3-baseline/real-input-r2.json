@@ -1,0 +1,77 @@
+{
+  "date": "2026-09-16T12:08:47.961Z",
+  "results": [
+    {
+      "name": "I0 初始态（未用 debug 启动）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "{\"running\":true,\"locked\":false}"
+    },
+    {
+      "name": "I1 Pointer Lock（真实点击）",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "{\"locked\":false,\"isCanvas\":false,\"running\":true}"
+    },
+    {
+      "name": "I2 AudioContext（真实手势后）",
+      "layer": "AUDIO",
+      "result": "PASS",
+      "detail": "{\"created\":true,\"state\":\"running\",\"sampleRate\":44100,\"masterGain\":0.5,\"wind\":true,\"windGain\":0.0998120829463005,\"currentTime\":1}"
+    },
+    {
+      "name": "I3 相对鼠标 → 相机旋转",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "Δyaw=0.000 pitch=0.000"
+    },
+    {
+      "name": "I4 WASD 前进 → 位移",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "mid=0.00m total=0.00m"
+    },
+    {
+      "name": "I5 Sprint",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "walk=0.00 run=0.00 m/s"
+    },
+    {
+      "name": "I6 Crouch",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "crouchAmt=0.00"
+    },
+    {
+      "name": "I7 ADS（真实右键）",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "fov 75→75→75 pose={\"x\":0.013934874101664527,\"y\":-0.015252483303214557,\"z\":-0.5}"
+    },
+    {
+      "name": "I8 Fire（真实点击）",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "mag 30→30 shots+0 recoil=0.0000"
+    },
+    {
+      "name": "I9 Reload（真实 R）",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "mid=5 reloading=0.00 end=5"
+    },
+    {
+      "name": "I10 Weapon switch（真实 3）",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "weapon=ar"
+    },
+    {
+      "name": "I11 Interact（真实 E，范围内外）",
+      "layer": "REAL INPUT",
+      "result": "FAIL",
+      "detail": "charges 3→3（范围内）→3（越界不触发）"
+    }
+  ]
+}

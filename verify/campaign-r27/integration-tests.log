@@ -1,0 +1,138 @@
+FLOW M1
+FLOW M2
+FLOW M3
+FLOW M4
+FLOW M5
+FLOW M6
+FLOW M7
+FLOW M8
+FLOW M9
+FLOW M10
+FLOW M11
+FLOW M12
+FLOW M13
+FLOW M14
+FLOW M15
+FLOW M16
+FLOW M17
+FLOW M18
+FLOW M19
+FLOW M20
+FLOW M21
+FLOW M22
+FLOW M23
+FLOW M24
+FLOW M25
+FLOW M26
+FLOW M27
+FLOW M28
+FLOW M29
+FLOW M30
+✔ six chapters: 30 missions, one active chain, all interactions share exact target coordinates (1234.73725ms)
+✔ interaction and clear gates reject future, remote and empty-room completion (1915.075209ms)
+✔ defense pauses away, survives reload and cannot finish with attackers alive (5510.618333ms)
+✔ stealth has a recoverable alarm branch and changes east-wing reinforcements (3163.182125ms)
+✔ v1 save migration retains equipment, advances to same chapter and keeps original snapshot (2.441375ms)
+✔ regional defense uses live AI movement with finite state and bounded spawns (1470.073708ms)
+✔ all 30 mission transitions: actual interaction API, finite encounters, saved defense clocks and only one finale (13261.591125ms)
+✔ chapter layout: each has 4+ regions, finite authored encounters and mandatory rest (0.553375ms)
+✔ every checkpoint and explicit guard spawn is collision-free (1247.103417ms)
+✔ late death returns to local checkpoint and keeps mission progress (1914.258334ms)
+✔ platform skirts have no vertical discontinuity along the core approach (0.528875ms)
+✔ all new regional supply caches have a reachable interaction apron (2828.268042ms)
+WALK M1:s1 2.3
+WALK M1:s2 81.0
+WALK M1:s3 8.7
+WALK M1:s4 4.5
+WALK M2:s1 131.9
+WALK M2:s2 0.0
+WALK M2:s3 31.2
+WALK M3:s1 90.4
+WALK M3:s2 6.2
+WALK M3:s3 9.1
+WALK M4:s1 20.3
+WALK M4:s2 0.0
+WALK M5:s1 89.3
+WALK M5:s2 8.7
+WALK M5:s3 0.0
+WALK M6:s1 59.3
+WALK M6:s2 26.0
+WALK M6:s3 5.8
+WALK M7:s1 70.3
+WALK M7:s2 0.0
+WALK M8:s1 115.7
+WALK M8:s2 1.1
+WALK M8:s3 3.0
+WALK M9:s1 22.3
+WALK M9:s2 10.5
+WALK M10:s1 224.0
+WALK M10:s2 11.6
+WALK M10:s3 0.0
+WALK M11:s1 49.4
+WALK M11:s2 13.8
+WALK M11:s3 5.8
+WALK M12:s1 69.6
+WALK M12:s2 4.5
+WALK M12:s3 0.0
+WALK M13:s1 121.0
+WALK M13:s2 1.5
+WALK M14:s1 101.7
+WALK M14:s2 13.7
+WALK M14:s3 0.0
+WALK M15:s1 69.5
+WALK M15:s2 4.6
+WALK M16:s1 40.9
+WALK M16:s2 22.2
+WALK M16:s3 9.0
+WALK M17:s1 117.1
+WALK M17:s2 9.2
+WALK M17:s3 4.7
+WALK M17:s4 0.0
+WALK M18:s1 76.5
+WALK M18:s2 4.7
+WALK M19:s1 132.6
+WALK M19:s2 3.0
+WALK M19:s3 5.6
+WALK M20:s1 17.3
+WALK M20:s2 0.0
+WALK M20:s3 37.9
+WALK M21:s1 1.5
+WALK M21:s2 25.5
+WALK M21:s3 27.6
+WALK M22:s1 18.0
+WALK M22:s2 1.3
+WALK M22:s3 0.0
+WALK M23:s1 104.6
+WALK M23:s2 13.5
+WALK M23:s3 0.0
+WALK M24:s1 128.5
+WALK M24:s2 22.9
+WALK M24:s3 2.9
+WALK M25:s1 104.6
+WALK M25:s2 17.1
+WALK M25:s3 0.0
+WALK M26:s1 129.3
+WALK M26:s2 5.3
+WALK M26:s3 0.0
+WALK M27:s1 117.6
+WALK M27:s2 11.8
+WALK M27:s3 27.2
+WALK M28:s1 104.1
+WALK M28:s2 10.5
+WALK M28:s3 21.8
+WALK M28:s4 40.1
+WALK M29:s1 39.3
+WALK M29:s2 17.1
+WALK M29:s3 0.0
+WALK M30:s1 0.0
+WALK M30:s2 0.0
+WALK M30:s3 113.0
+✔ six-chapter navigation: physical walking through every objective, door and exit (3694.360584ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26614.196333

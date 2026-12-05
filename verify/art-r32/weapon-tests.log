@@ -1,0 +1,35 @@
+✔ ar holds the gun within reach during aim, recoil, turning and reload (135.738667ms)
+✔ sg holds the gun within reach during aim, recoil, turning and reload (47.864375ms)
+✔ sniper holds the gun within reach during aim, recoil, turning and reload (58.951042ms)
+✔ COMBO sprint+reload: 疾跑中换弹 → 换弹完成且无卡死 (2040.56775ms)
+✔ COMBO sprint+switch: 疾跑中切枪 → 武器切换且仍在移动 (1764.408167ms)
+✔ COMBO ADS+switch / ADS+reload: 瞄准中切枪/换弹 → ADS 正常退出 (1772.583292ms)
+✔ COMBO crouch+sprint: 蹲伏时 Shift 不触发 sprint（规则一致） (2607.47ms)
+✔ COMBO interact during reload: 换弹中互动 → 两者独立完成 (3149.447458ms)
+✔ COMBO switch during reload: 换弹中切枪 → 挂起语义（已有 W6，此处验证状态不卡） (2251.400584ms)
+✔ COMBO fire during interact: 开火+互动同帧 → 射击结算且互动生效 (2062.85525ms)
+✔ COMBO Shift held across reload: Shift 全程按住 → 无永久 sprint/卡键 (1624.632333ms)
+✔ COMBO weapon visibility: 任意组合后武器模型不隐藏（equip 就绪即可见） (1379.354417ms)
+✔ weapon surfaces retain their authored double-sided material flag (37.326416ms)
+✔ sg split preserves the imported surface and produces finite moving parts (61.652458ms)
+✔ sniper split preserves the imported surface and produces finite moving parts (43.743042ms)
+✔ winter-glove retains normalised weights and finite grasp deformation (47.951333ms)
+✔ winter-glove-support retains normalised weights and finite grasp deformation (16.113083ms)
+✔ authored weapons provide finite surfaces, independently moving parts and sight anchors (320.802125ms)
+✔ WEAPON-TAC-1: 空匣切副武器显著快于原地换弹（B < A×0.6） (3871.98825ms)
+✔ WEAPON-EQUIP: 切枪 equip 时间内不能开火（就位时间存在且很短） (1772.927167ms)
+✔ WEAPON-ROLE: 两把武器角色差异成立（副武器切枪更快/主武器弹匣更大） (0.214083ms)
+✔ W1: 开局武器槽 = [ar, sg]，当前 = ar（槽位1） (2003.896083ms)
+✔ W2+W3: switchTo=槽位2武器（sg）→ active weapon 变 sg (1750.808292ms)
+✔ W4: HUD 槽位显示映射确定（weapon 名可从 weapons 表得出） (1805.105834ms)
+✔ W5: 切到 B 开一枪 → B mag-1、A mag 不变；切回 A（Digit1 语义） (2575.737583ms)
+✔ W6: 换弹中切枪 → 语义 A（挂起换弹）：B 立即生效、状态不卡死、切回续换 (3129.537083ms)
+✔ W7: 不持有的武器 id 不得切枪（防静默吃键回归） (2254.436917ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18748.355584

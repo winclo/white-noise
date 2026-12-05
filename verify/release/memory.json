@@ -1,0 +1,31 @@
+{
+  "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "buildHashShort": "2782a6b5d038",
+  "timestamp": "2026-09-26T00:31:03.557Z",
+  "command": "release-verify memory",
+  "toolVersion": "R9.1",
+  "start": {
+    "meshes": 2326,
+    "geoms": 1333,
+    "mats": 1175,
+    "texs": 46,
+    "lights": 24,
+    "lightsVisible": 9,
+    "heapMB": 100.9
+  },
+  "end": {
+    "meshes": 2326,
+    "geoms": 1333,
+    "mats": 1175,
+    "texs": 46,
+    "lights": 24,
+    "lightsVisible": 6,
+    "heapMB": 100.5
+  },
+  "note": "30-60min 长跑见 tools/mem-leak.mjs（如存在）；本采样覆盖主线路线一轮",
+  "gates": {
+    "geoms_stable": "PASS",
+    "mats_stable": "PASS",
+    "texs_stable": "PASS"
+  }
+}

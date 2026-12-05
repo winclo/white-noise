@@ -1,0 +1,133 @@
+{
+  "buildHash": "7fff0af33782549746727cbcbaefca33c90efd8f7ca361aeb33722c092ed460c",
+  "buildHashShort": "7fff0af33782",
+  "timestamp": "2026-09-23T20:26:43.364Z",
+  "command": "npm run realinput",
+  "toolVersion": "R9.1",
+  "allPass": false,
+  "envLimited": true,
+  "passCount": 18,
+  "totalCount": 20,
+  "results": [
+    {
+      "name": "I0 初始态（未用 debug 启动）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "{\"running\":true,\"locked\":false}"
+    },
+    {
+      "name": "I1 Pointer Lock（真实点击）",
+      "layer": "REAL INPUT",
+      "result": "ENV",
+      "detail": "{\"locked\":false,\"isCanvas\":false,\"running\":true,\"err\":\"gesture-fallback\"}"
+    },
+    {
+      "name": "I2 AudioContext（真实手势后）",
+      "layer": "AUDIO",
+      "result": "PASS",
+      "detail": "{\"created\":true,\"state\":\"running\",\"sampleRate\":48000,\"masterGain\":0.5,\"wind\":true,\"windGain\":0.08840011060237885,\"currentTime\":26.47}"
+    },
+    {
+      "name": "I3 相对鼠标 → 相机旋转",
+      "layer": "REAL INPUT",
+      "result": "ENV",
+      "detail": "Δyaw=0.000 pitch=0.000（环境限制：屏幕锁定）"
+    },
+    {
+      "name": "I4 WASD 前进 → 位移",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "mid=2.23m total=10.39m"
+    },
+    {
+      "name": "I5 Sprint",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "walk=0.00 run=12.40 m/s"
+    },
+    {
+      "name": "I6 Crouch",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "crouchAmt=1.00"
+    },
+    {
+      "name": "I7 ADS（真实右键）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "fov 75.01→58.64→75 pose={\"x\":-0.0013970905103762898,\"y\":-0.1498584695977558,\"z\":-0.33995204049650035}"
+    },
+    {
+      "name": "I8 Fire（真实点击）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "mag 14→12 shots+2 recoil=0.0000"
+    },
+    {
+      "name": "I9 Reload（真实 R）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "mid=5 reloading=1.57 end=30"
+    },
+    {
+      "name": "I10 Digit3 切狙击枪",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "weapon=sniper（应为 sniper）"
+    },
+    {
+      "name": "I11 Interact（真实 E，范围内外）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "charges 3→2（范围内）→2（越界不触发）"
+    },
+    {
+      "name": "I13 Digit2 武器切换",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "weapon=sg hud=\"[2] M-破冰 12\""
+    },
+    {
+      "name": "I14 Digit1 切回",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "weapon=ar hud=\"[1] AR-7 风暴\""
+    },
+    {
+      "name": "I15 切枪后实弹来源",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "sg 6→5（应-1）, ar 30→30（应不变）"
+    },
+    {
+      "name": "I16 W 步行速度",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "6.79 m/s"
+    },
+    {
+      "name": "I17 W+ShiftLeft 疾行速度",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "12.38 m/s"
+    },
+    {
+      "name": "I18 Sprint 比率达标",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "ratio=1.82（walk 6.79 / sprint 12.38）"
+    },
+    {
+      "name": "I18b Sprint FOV 展宽（疾跑感知）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "fov 疾跑中 81.3° vs 静止 75.0°"
+    },
+    {
+      "name": "I19 疾跑中切枪组合",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "weapon=sg sprinting=true fov=81.5°"
+    }
+  ]
+}

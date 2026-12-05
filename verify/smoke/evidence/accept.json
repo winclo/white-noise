@@ -1,0 +1,59 @@
+{
+  "steps": [
+    {
+      "step": "S1 页面错误",
+      "result": "PASS"
+    },
+    {
+      "step": "S2 调试接口",
+      "result": "PASS"
+    },
+    {
+      "step": "S2b 模型资源",
+      "result": "PASS 11 个模型"
+    },
+    {
+      "step": "S3 音频上下文",
+      "result": "BLOCKED（需真实用户手势）"
+    },
+    {
+      "step": "S4 FPS(营地)",
+      "result": "INFO avg=108.5 p50=119 p1=57.5"
+    },
+    {
+      "step": "S5 地标截图",
+      "result": "PASS 4 张，机位均靠近对应地标"
+    },
+    {
+      "step": "S6 暴风雪",
+      "result": "PASS tMin→491.38972222224845"
+    },
+    {
+      "step": "S7 射击冒烟",
+      "result": "PASS shots=5"
+    },
+    {
+      "step": "S7b 命中/弹壳特效坐标",
+      "result": "PASS"
+    },
+    {
+      "step": "S7c J 键任务地图",
+      "result": "PASS"
+    },
+    {
+      "step": "S8 存档持久化",
+      "result": "PASS hp=77 x=-330.0"
+    },
+    {
+      "step": "S9 重载后错误",
+      "result": "PASS"
+    }
+  ],
+  "errors": [],
+  "fps": {
+    "avg": 108.5,
+    "p1": 57.5,
+    "p50": 119,
+    "min": 56.8
+  }
+}

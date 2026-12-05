@@ -1,0 +1,108 @@
+{
+  "buildHash": "4058be07ddee0e150f0ed4c44d67dbb05d278c6cb6397053ff887bb0c1785c0f",
+  "buildHashShort": "4058be07ddee",
+  "timestamp": "2026-09-28T04:38:10.185Z",
+  "command": "npm test; campaign-audit; campaign/chapters/e2e tests; campaign-browser",
+  "toolVersion": "R9.1",
+  "quickTests": {
+    "tests": 151,
+    "pass": 151,
+    "fail": 0,
+    "skipped": 0,
+    "buildHash": "4058be07ddee0e150f0ed4c44d67dbb05d278c6cb6397053ff887bb0c1785c0f"
+  },
+  "campaignTests": {
+    "tests": 13,
+    "pass": 13,
+    "fail": 0
+  },
+  "browserChecks": {
+    "tests": 6,
+    "pass": 6,
+    "errors": []
+  },
+  "layout": {
+    "objectives": 87,
+    "failures": []
+  },
+  "flow": {
+    "objectives": 87,
+    "finales": 1
+  },
+  "walk": {
+    "objectives": 87,
+    "passed": true
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "失联的补给线",
+      "routeM": 487,
+      "maxLegM": 133,
+      "sites": 5,
+      "enemies": 6,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 42
+    },
+    {
+      "chapter": 2,
+      "title": "哨兵之眼",
+      "routeM": 555,
+      "maxLegM": 226,
+      "sites": 4,
+      "enemies": 12,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 78
+    },
+    {
+      "chapter": 3,
+      "title": "错误的归航",
+      "routeM": 461,
+      "maxLegM": 123,
+      "sites": 5,
+      "enemies": 12,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 68
+    },
+    {
+      "chapter": 4,
+      "title": "仿声者",
+      "routeM": 486,
+      "maxLegM": 134,
+      "sites": 4,
+      "enemies": 7,
+      "patrol": 2,
+      "alarmExtra": 2,
+      "holdSeconds": 24
+    },
+    {
+      "chapter": 5,
+      "title": "深钻计划",
+      "routeM": 474,
+      "maxLegM": 131,
+      "sites": 4,
+      "enemies": 13,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 88
+    },
+    {
+      "chapter": 6,
+      "title": "最后的静默",
+      "routeM": 644,
+      "maxLegM": 131,
+      "sites": 5,
+      "enemies": 19,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 86
+    }
+  ],
+  "limitations": [
+    "Combat in full-flow and physical navigation tests is explicitly staged, not a human campaign playthrough.",
+    "No current AAA art or whole-scene performance acceptance."
+  ]
+}

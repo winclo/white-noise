@@ -1,0 +1,65 @@
+{
+  "generated": "2026-09-16T23:17:36.308Z",
+  "build": {
+    "hash": "a926427d9f9c"
+  },
+  "realInput": {
+    "latest": {
+      "pass": 10,
+      "total": 12,
+      "date": "2026-09-16T17:51:00.064Z"
+    },
+    "confirmedPass": false
+  },
+  "baselinePerf": {
+    "camp": {
+      "avg": 120.4,
+      "p1": 107.5,
+      "min": 106.4,
+      "outliers": 0
+    },
+    "tundra": {
+      "avg": 120.4,
+      "p1": 107.5,
+      "min": 102,
+      "outliers": 0
+    },
+    "facility": {
+      "avg": 120.3,
+      "p1": 106.4,
+      "min": 106.4,
+      "outliers": 0
+    }
+  },
+  "afterPerf": {
+    "camp": {
+      "avg": 120.6,
+      "p1": 99,
+      "min": 96.2,
+      "outliers": 0
+    },
+    "tundra": {
+      "avg": 120.6,
+      "p1": 98,
+      "min": 97.1,
+      "outliers": 0
+    },
+    "facility": {
+      "avg": 120.4,
+      "p1": 99,
+      "min": 15,
+      "outliers": 1
+    },
+    "storm": {
+      "avg": 120.6,
+      "p1": 98,
+      "min": 96.2,
+      "outliers": 0
+    },
+    "drawCalls": 59,
+    "tris": 119914
+  },
+  "consistencyChecks": [
+    "WARN: real input latest is 10/12 not 12/12"
+  ]
+}

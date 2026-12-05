@@ -1,0 +1,449 @@
+{
+  "kind": "integration-fixture-not-combat-skill",
+  "objectives": [
+    {
+      "key": "M1:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M1:s2",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M1:s3",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M1:s4",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M2:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M2:s2",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M2:s3",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M3:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M3:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M3:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M4:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M4:s2",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M5:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M5:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M5:s3",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M6:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M6:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M6:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M7:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M7:s2",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M8:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M8:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M8:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M9:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M9:s2",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M10:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M10:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M10:s3",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M11:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M11:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M11:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M12:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M12:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M12:s3",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M13:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M13:s2",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M14:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M14:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M14:s3",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M15:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M15:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M16:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M16:s2",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M16:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M17:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M17:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M17:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M17:s4",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M18:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M18:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M19:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M19:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M19:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M20:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M20:s2",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M20:s3",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M21:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M21:s2",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M21:s3",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M22:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M22:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M22:s3",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M23:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M23:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M23:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M24:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M24:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M24:s3",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M25:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M25:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M25:s3",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M26:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M26:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M26:s3",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M27:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M27:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M27:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M28:s1",
+      "kind": "move",
+      "passed": true
+    },
+    {
+      "key": "M28:s2",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M28:s3",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M28:s4",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M29:s1",
+      "kind": "clear",
+      "passed": true
+    },
+    {
+      "key": "M29:s2",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M29:s3",
+      "kind": "defend",
+      "passed": true
+    },
+    {
+      "key": "M30:s1",
+      "kind": "interact",
+      "passed": true
+    },
+    {
+      "key": "M30:s2",
+      "kind": "hold",
+      "passed": true
+    },
+    {
+      "key": "M30:s3",
+      "kind": "move",
+      "passed": true
+    }
+  ],
+  "chapterEvents": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "finales": 1,
+  "enemies": 71
+}

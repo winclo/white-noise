@@ -1,0 +1,48 @@
+{
+  "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "buildHashShort": "2782a6b5d038",
+  "timestamp": "2026-09-26T00:31:28.586Z",
+  "command": "node tools/aaa-accept.mjs",
+  "toolVersion": "R9.1",
+  "at": "2026-09-26T00:31:28.587Z",
+  "steps": [
+    {
+      "step": "A1 console零错误",
+      "result": "PASS"
+    },
+    {
+      "step": "A2 AAA模块装载",
+      "result": "PASS {\"hasPostfx\":true,\"hasBarks\":true,\"debugObj\":true}"
+    },
+    {
+      "step": "A4 FPS(营地,含postfx)",
+      "result": "PASS avg=120.3 p50=120.5 min=106.4"
+    },
+    {
+      "step": "A5 射击冒烟(真实输入)",
+      "result": "PASS shots=7"
+    },
+    {
+      "step": "A6 低血/受伤渲染",
+      "result": "PASS"
+    },
+    {
+      "step": "A7 弹孔/弹壳/蒸汽",
+      "result": "PASS holes=6 casings=62 breaths=8"
+    },
+    {
+      "step": "A8 残留错误",
+      "result": "PASS"
+    }
+  ],
+  "fps": {
+    "avg": 120.3,
+    "p50": 120.5,
+    "min": 106.4
+  },
+  "shots": [
+    "aaa-01-camp-postfx.png",
+    "aaa-02-fire.png",
+    "aaa-03-lowhp.png"
+  ]
+}

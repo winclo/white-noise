@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白噪禁区 · R30 持枪手臂精修</title>
+<style>
+:root{color-scheme:dark;--bg:#10181c;--panel:#1c282d;--line:#34434a;--text:#dde5e4;--muted:#9aaaae;--accent:#cfb47f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.7 system-ui,-apple-system,sans-serif}a{color:var(--accent);text-underline-offset:4px}header,main,footer{max-width:1680px;margin:auto;padding:24px 30px}header{border-bottom:1px solid var(--line)}small{color:var(--accent);letter-spacing:3px;font:11px monospace}h1{margin:8px 0;font-size:27px}h2{font-size:18px;margin:28px 0 10px}p{margin:8px 0;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:20px;margin-top:14px}.tabs{display:flex;gap:8px;margin-bottom:18px}button{font:inherit;cursor:pointer;color:var(--text);border:1px solid var(--line);background:var(--panel);padding:9px 18px;border-radius:3px}button[aria-pressed=true]{background:var(--accent);color:#172024}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0;min-width:0}img{width:100%;display:block;border:1px solid var(--line)}figcaption{padding:7px 0;color:var(--muted);font-size:12px}.image{position:relative}.tag{position:absolute;left:12px;top:12px;background:#0e1b22e8;padding:4px 10px;color:#f4f1e8;font-size:12px}.tag.new{background:#30443fe8}.notes{background:var(--panel);border-left:2px solid var(--accent);padding:15px 20px;margin:20px 0}.notes p:first-child{color:var(--text)}.evidence{font:12px/1.8 monospace;color:var(--muted)}table{border-collapse:collapse;width:100%;max-width:950px;margin:12px 0}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line)}th{font-weight:500;color:var(--muted)}.controls{display:flex;align-items:center;gap:18px;margin:10px 0 16px}.controls label{cursor:pointer}.legend{font-size:12px;color:var(--muted)}video{width:100%;display:block;max-height:620px;background:#101519;border:1px solid var(--line)}.motion{max-width:1100px}.target{max-width:1050px}footer{border-top:1px solid var(--line);font-size:12px;color:var(--muted)}@media(max-width:800px){header,main,footer{padding:20px 14px}.pair{grid-template-columns:1fr}.tabs button{flex:1;padding:8px}h1{font-size:23px}.controls{flex-wrap:wrap}th,td{padding:7px;font-size:12px}}
+</style>
+<header><small>WHITE NOISE / VIEWMODEL 30</small><h1>持枪距离、手臂比例与关节姿态精修</h1><p>前后实机对照 · 完整肩肘腕检查 · 三枪连续动作</p><nav><a href="../?r=30">进入游戏</a><a href="review-r29.html">上一轮三枪重建</a><a href="review-r28.html">环境与效果图</a><a href="../ART-REVIEW-R30.md">本轮报告</a></nav></header>
+<main>
+<div class="tabs" aria-label="检查武器"><button data-gun="ar" aria-pressed="true">1 · AR-7</button><button data-gun="sg" aria-pressed="false">2 · M-12</button><button data-gun="sniper" aria-pressed="false">3 · LR-9</button></div>
+<div class="pair"><figure><div class="image"><a id="oldLink"><img id="old" alt="修改前的实机持枪视角"></a><span class="tag">修改前 · R29</span></div><figcaption>上一轮持枪截图。任务提示与动态画面细节可能不同。</figcaption></figure><figure><div class="image"><a id="newLink"><img id="new" alt="修正手臂比例后的实机持枪视角"></a><span class="tag new">修改后 · R30</span></div><figcaption>当前构建真实截图，点击查看完整尺寸。</figcaption></figure></div>
+<div class="notes"><p id="note"></p><p>上臂与前臂仍为 31.5 / 28.5 厘米。改动集中在枪的放置、身体支撑、肘部方向、后坐支点及袖子轮廓；旧姿态曾把前肩推进约 17–21 厘米来补偿过远的前手目标。</p></div>
+<table><thead><tr><th>当前普通持枪</th><th>肩部前移：旧 → 新</th><th>腕部弯折：旧 → 新</th><th>当前肘部屈曲</th></tr></thead><tbody id="metrics"><tr><td colspan="4">读取实际姿态记录……</td></tr></tbody></table>
+<div class="evidence" id="evidence">读取本轮验证记录……</div>
+<h2>完整手臂检查</h2><p>下方为实际运行模型的中性照明检查视角，可看到游戏画面以外的肩肘腕链。肩部开口属于第一人称模型的裁切端。</p><div class="controls"><label><input id="guides" type="checkbox"> 显示肩、肘、腕路径</label><span class="legend">橙色：左臂 · 青色：右臂</span></div>
+<div class="pair"><figure><a id="overviewLink"><img id="overview" alt="完整双臂与枪械的斜侧面检查"></a><figcaption>斜侧面 · 上臂、前臂与枪的比例</figcaption></figure><figure><a id="profileLink"><img id="profile" alt="完整双臂侧面及关节路径"></a><figcaption>侧面 · 肘部屈曲与袖子截面</figcaption></figure></div>
+<h2>左右手握持近景</h2><div class="pair"><figure><a id="leftLink"><img id="left" alt="左手包握与袖口近景"></a><figcaption>支撑手、袖口及护木接触</figcaption></figure><figure><a id="rightLink"><img id="right" alt="右手握把、食指与袖口近景"></a><figcaption>扳机手、食指及手腕</figcaption></figure></div>
+<h2>实机瞄准与换弹</h2><div class="pair"><figure><a id="adsLink"><img id="ads" alt="实际输入触发的瞄准状态"></a><figcaption>瞄准状态；狙击镜内隐藏视图模型。</figcaption></figure><figure><a id="reloadLink"><img id="reload" alt="实际输入触发的换弹动作"></a><figcaption>换弹中间姿态</figcaption></figure></div><figure class="motion"><video id="movie" controls preload="none" aria-label="本轮实机换弹动作录像"></video><figcaption>连续录像：复看手臂长度、手腕转动和活动部件联动。</figcaption></figure>
+<h2>服装与手部目标参考</h2><p>这是此前生成的概念图。当前游戏完成度以上方的实机画面为准；细腻布料压褶、逐指接触和完整机械操作仍需继续打磨。</p><figure class="target"><a href="../art/r28/concepts/11-first-person-arms.png" target="_blank"><img src="../art/r28/concepts/11-first-person-arms.png" alt="持枪手部和冬季服装目标概念图" loading="lazy"></a></figure>
+</main><footer>2026-09-30 · 本轮修正手臂伸长观感及运动时的过度够伸。动作和数值检查不能证明全部动作达到 3A 美术完成度；当前仍不宣称综合 90 分。</footer>
+<script>
+const $=id=>document.getElementById(id);
+const notes={ar:'将枪组收近并调整前肘位置；收窄前臂与肘部体积，减小夸张的袖褶。后坐绕握把旋转，避免抬枪时再次把前手推远。',sg:'按托住护木的掌向重新确定前肘平面，并让肘部下沉。减轻腕部侧折，保持左手和泵动护木同步。',sniper:'校准双肩与瞄准位置，修正前臂和扳机手的折腕。保持短按锁定瞄准后松开、独立主键射击的输入行为。'};
+let selected='ar',records;
+function setImage(id,path){$(id).src=path;$(id+'Link').href=path;$(id+'Link').target='_blank';}
+function profile(){setImage('profile','art-r30/studio/'+selected+($('guides').checked?'-profile-guides.png':'-profile.png'));}
+function metrics(){if(!records)return;const [old,current]=records,kind=selected;
+const oldArms=old.poses[kind+'-hip'].arms,newArms=current.poses[kind+'-hip'].arms;
+$('metrics').replaceChildren(...newArms.map((a,i)=>{const row=document.createElement('tr');
+for(const text of [a.side==='L'?'左臂':'右臂',`${(oldArms[i].protraction*100).toFixed(1)} → ${(a.protraction*100).toFixed(1)} cm`,`${oldArms[i].wristBendDeg.toFixed(1)} → ${a.wristBendDeg.toFixed(1)}°`,`${a.elbowFlexDeg.toFixed(1)}°`]){const td=document.createElement('td');td.textContent=text;row.append(td);}return row;}));}
+function select(gun){selected=gun;document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gun===gun)));$('note').textContent=notes[gun];
+setImage('old','art-r30/before/'+gun+'-hip.png');setImage('new','art-r30/first-person/'+gun+'-hip.png');
+setImage('left','art-r30/studio/'+gun+'-L.png');setImage('right','art-r30/studio/'+gun+'-R.png');setImage('overview','art-r30/studio/'+gun+'-overview.png');profile();
+setImage('ads','art-r30/first-person/'+gun+'-ads.png');setImage('reload','art-r30/first-person/'+gun+'-reload-out.png');
+$('movie').pause();$('movie').src='art-r30/first-person/'+gun+'-reload.mp4';$('movie').load();metrics();history.replaceState(null,'','#'+gun);}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>select(b.dataset.gun)));$('guides').addEventListener('change',profile);
+select(Object.keys(notes).includes(location.hash.slice(1))?location.hash.slice(1):'ar');
+Promise.all(['art-r29/first-person/evidence.json','art-r30/first-person/evidence.json'].map(path=>fetch(path).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}))).then(j=>{records=j;metrics();const current=j[1];
+$('evidence').textContent=`构建 ${current.buildHashShort} · 实机动作检查 ${current.checks.filter(c=>c.pass).length}/${current.checks.length} · 截图 ${current.shots.length} · 录像 ${current.movies?.length??0} · 捕获错误 ${current.errors.length}${current.passed?'':' · 本次检查未通过'}`;
+}).catch(()=>$('evidence').textContent='验证记录暂不可读取，请查看本轮报告。');
+</script></html>

@@ -1,0 +1,9 @@
+{
+  "buildHash": "ce7db65db794f304eeed8036c1451c02ba03cdbe8d76d770be5996693ce3e97d",
+  "buildHashShort": "ce7db65db794",
+  "timestamp": "2026-09-19T15:36:40.298Z",
+  "command": "npm run realinput (FATAL)",
+  "toolVersion": "R6.0",
+  "fatal": "Error: page eval: {\"exceptionId\":1,\"text\":\"Uncaught\",\"lineNumber\":0,\"columnNumber\":44,\"scriptId\":\"5\",\"exception\":{\"type\":\"object\",\"subtype\":\"error\",\"className\":\"TypeError\",\"description\":\"TypeError: Cannot read properties of null (reading 'style')\\n    at <anonymous>:1:45\",\"objectId\":\"-3482770219572888437.1.2\"}}",
+  "results": []
+}

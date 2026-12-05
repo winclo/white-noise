@@ -1,0 +1,127 @@
+✔ DEATH-RESPAWN tundra: 死亡 → 重生 → 状态一致 (1216.275958ms)
+✔ DEATH-RESPAWN forest: 死亡 → 重生 → 状态一致 (1206.153417ms)
+✔ DEATH-RESPAWN k7-door: 死亡 → 重生 → 状态一致 (1166.247083ms)
+✔ DEATH-RESPAWN k7-inside: 死亡 → 重生 → 状态一致 (1158.723083ms)
+✔ DEATH-RESPAWN mission-c3: 死亡 → 重生 → 状态一致 (1172.490541ms)
+✔ DEATH-RESPAWN respawn-safe: 营地重生点到敌人距离 ≥ 安全值（不到枪口） (1194.858083ms)
+WALK M1:s1 2.3
+WALK M1:s2 81.0
+WALK M1:s3 8.7
+WALK M1:s4 4.5
+WALK M2:s1 131.9
+WALK M2:s2 0.0
+WALK M2:s3 31.2
+WALK M3:s1 90.4
+WALK M3:s2 6.2
+WALK M3:s3 9.1
+WALK M4:s1 20.3
+WALK M4:s2 0.0
+WALK M5:s1 89.3
+WALK M5:s2 8.7
+WALK M5:s3 0.0
+WALK M6:s1 59.3
+WALK M6:s2 26.0
+WALK M6:s3 5.8
+WALK M7:s1 70.3
+WALK M7:s2 0.0
+WALK M8:s1 115.7
+WALK M8:s2 1.1
+WALK M8:s3 3.0
+WALK M9:s1 22.3
+WALK M9:s2 10.5
+WALK M10:s1 224.0
+WALK M10:s2 11.6
+WALK M10:s3 0.0
+WALK M11:s1 49.4
+WALK M11:s2 13.8
+WALK M11:s3 5.8
+WALK M12:s1 69.6
+WALK M12:s2 4.5
+WALK M12:s3 0.0
+WALK M13:s1 121.0
+WALK M13:s2 1.5
+WALK M14:s1 101.7
+WALK M14:s2 13.7
+WALK M14:s3 0.0
+WALK M15:s1 69.5
+WALK M15:s2 4.6
+WALK M16:s1 40.9
+WALK M16:s2 22.2
+WALK M16:s3 9.0
+WALK M17:s1 117.1
+WALK M17:s2 9.2
+WALK M17:s3 4.7
+WALK M17:s4 0.0
+WALK M18:s1 76.5
+WALK M18:s2 4.7
+WALK M19:s1 132.6
+WALK M19:s2 3.0
+WALK M19:s3 5.6
+WALK M20:s1 17.3
+WALK M20:s2 0.0
+WALK M20:s3 37.9
+WALK M21:s1 1.5
+WALK M21:s2 25.5
+WALK M21:s3 27.6
+WALK M22:s1 18.0
+WALK M22:s2 1.3
+WALK M22:s3 0.0
+WALK M23:s1 104.6
+WALK M23:s2 13.5
+WALK M23:s3 0.0
+WALK M24:s1 128.5
+WALK M24:s2 22.9
+WALK M24:s3 2.9
+WALK M25:s1 104.6
+WALK M25:s2 17.1
+WALK M25:s3 0.0
+WALK M26:s1 129.3
+WALK M26:s2 5.3
+WALK M26:s3 0.0
+WALK M27:s1 117.6
+WALK M27:s2 11.8
+WALK M27:s3 27.2
+WALK M28:s1 104.1
+WALK M28:s2 10.5
+WALK M28:s3 21.8
+WALK M28:s4 40.1
+WALK M29:s1 39.3
+WALK M29:s2 17.1
+WALK M29:s3 0.0
+WALK M30:s1 0.0
+WALK M30:s2 0.0
+WALK M30:s3 113.0
+✔ six-chapter navigation: physical walking through every objective, door and exit (1987.239792ms)
+✔ COMBO sprint+reload: 疾跑中换弹 → 换弹完成且无卡死 (1193.489875ms)
+✔ COMBO sprint+switch: 疾跑中切枪 → 武器切换且仍在移动 (1177.189042ms)
+✔ COMBO ADS+switch / ADS+reload: 瞄准中切枪/换弹 → ADS 正常退出 (1164.5445ms)
+✔ COMBO crouch+sprint: 蹲伏时 Shift 不触发 sprint（规则一致） (1201.377ms)
+✔ COMBO interact during reload: 换弹中互动 → 两者独立完成 (1190.910375ms)
+✔ COMBO switch during reload: 换弹中切枪 → 挂起语义（已有 W6，此处验证状态不卡） (1215.980208ms)
+✔ COMBO fire during interact: 开火+互动同帧 → 射击结算且互动生效 (1188.143958ms)
+✔ COMBO Shift held across reload: Shift 全程按住 → 无永久 sprint/卡键 (1218.79075ms)
+✔ COMBO weapon visibility: 任意组合后武器模型不隐藏（equip 就绪即可见） (1196.251541ms)
+✔ K-SPACE-1/2: 首入公平 + 威胁建立 (1319.370334ms)
+✔ K-SPACE-3: 主轴 15m 内 ≥2 个可用掩体候选（≥1 full） (1217.13425ms)
+✔ SAVE-RELOAD S0: 全字段恢复一致 (2459.944959ms)
+✔ SAVE-RELOAD S0: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2440.065334ms)
+✔ SAVE-RELOAD S1: 全字段恢复一致 (2343.633292ms)
+✔ SAVE-RELOAD S1: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2371.26275ms)
+✔ SAVE-RELOAD S2: 全字段恢复一致 (2428.070083ms)
+✔ SAVE-RELOAD S2: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2301.306834ms)
+✔ SAVE-RELOAD S3: 全字段恢复一致 (2259.4165ms)
+✔ SAVE-RELOAD S3: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2377.433417ms)
+✔ SAVE-RELOAD S4: 全字段恢复一致 (2284.334875ms)
+✔ SAVE-RELOAD S4: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2263.376541ms)
+✔ SAVE-RELOAD S5: 全字段恢复一致 (2292.658083ms)
+✔ SAVE-RELOAD S5: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2273.174ms)
+✔ SAVE-RELOAD S6: 全字段恢复一致 (2248.040458ms)
+✔ SAVE-RELOAD S6: 重载后可继续推进（不卡死/不复活异常/门不重锁） (2278.496167ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42401.309459

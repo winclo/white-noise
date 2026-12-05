@@ -1,0 +1,41 @@
+{
+  "buildHash": "174734af0446de9ecd0563fc5d5131de63f0aecd2dd3c387c495174a8891c478",
+  "buildHashShort": "174734af0446",
+  "timestamp": "2026-09-20T22:55:58.477Z",
+  "command": "node tools/test-all.mjs long",
+  "toolVersion": "R9.1",
+  "suite": "long",
+  "groups": {
+    "integration": {
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "durationMs": 42440,
+      "timedOut": false
+    }
+  },
+  "perTest": {
+    "B1 E2E：补给→雷达站清场→控制台→M1": "pass",
+    "B2-INTEGRATION：K-7 系统集成（ground truth bot + direct use）": "pass",
+    "G3 反作弊审计：PerceptionBot 源码零 ground-truth": "pass",
+    "K1 营地→K-7 外围：全自主导航（无传送/无真值）": "pass",
+    "K2 合法入口：prompt→interactEdge→S-1 开启→进入设施": "pass",
+    "K3 设施首敌：vision→合法交战→存活60s（不要求击杀）": "pass",
+    "K4 2v1 生存：LOS break/reposition/reload/cover/heal 全指标": "pass",
+    "K5 任务链：breaker→C3→S-2（prompt+interactEdge，无直调）": "pass"
+  },
+  "totals": {
+    "tests": 8,
+    "pass": 8,
+    "fail": 0,
+    "skipped": 0
+  },
+  "durations": {
+    "quickMs": 0,
+    "longMs": 42440,
+    "totalMs": 42440
+  },
+  "verdict": "PASS"
+}

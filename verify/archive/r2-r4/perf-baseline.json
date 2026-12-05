@@ -1,0 +1,24 @@
+{
+  "date": "R2-baseline-before-visual-upgrade",
+  "camp": {
+    "avg": 120.4,
+    "p1": 107.5,
+    "min": 106.4
+  },
+  "tundra": {
+    "avg": 120.4,
+    "p1": 107.5,
+    "min": 102
+  },
+  "facility": {
+    "avg": 120.3,
+    "p1": 106.4,
+    "min": 106.4
+  },
+  "renderInfo": {
+    "calls": 44,
+    "tris": 119278,
+    "geoms": 33,
+    "tex": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "phase": "R7_BASELINE",
+  "frozenAt": "2026-09-17T22:19:00.503Z",
+  "toolVersion": "R6.0",
+  "buildHash": "980ba10643b706870900d55a1a8d226494b5dfdb98e02e7be5d75ac6ecbd5235",
+  "buildHashShort": "980ba10643b7",
+  "files": 58,
+  "r6GatesClosed": {
+    "digit2": "W1-W7 + I13-I15 全绿（R6 证据）",
+    "sprint": "I16-I18b ratio=1.82 + FOV 门全绿",
+    "blackSun": "SKY 门 32/32 PASS（8 方位×4 天气）"
+  }
+}

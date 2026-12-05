@@ -1,0 +1,135 @@
+{
+  "buildHash": "980ba10643b706870900d55a1a8d226494b5dfdb98e02e7be5d75ac6ecbd5235",
+  "buildHashShort": "980ba10643b7",
+  "timestamp": "2026-09-17T22:14:45.253Z",
+  "command": "npm run perf",
+  "toolVersion": "R6.0",
+  "scenes": {
+    "camp": {
+      "avgFps": 120,
+      "p1Fps": 97.1,
+      "hist": {
+        "counts": {
+          "<9": 1020,
+          "9-12": 180,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 85,
+          "9-12": 15,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 1200
+      },
+      "over25Pct": 0,
+      "simMsPerFrame": 0.014,
+      "renderMsPerFrame": 0.453,
+      "calls": 142,
+      "tris": 251490,
+      "vsyncSuspected": false
+    },
+    "tundra": {
+      "avgFps": 120,
+      "p1Fps": 98,
+      "hist": {
+        "counts": {
+          "<9": 1079,
+          "9-12": 122,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 89.842,
+          "9-12": 10.158,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 1201
+      },
+      "over25Pct": 0,
+      "simMsPerFrame": 0.017,
+      "renderMsPerFrame": 0.341,
+      "calls": 95,
+      "tris": 247534,
+      "vsyncSuspected": false
+    },
+    "facility": {
+      "avgFps": 120,
+      "p1Fps": 98,
+      "hist": {
+        "counts": {
+          "<9": 1059,
+          "9-12": 141,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 88.25,
+          "9-12": 11.75,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 1200
+      },
+      "over25Pct": 0,
+      "simMsPerFrame": 0.034,
+      "renderMsPerFrame": 0.27,
+      "calls": 49,
+      "tris": 242962,
+      "vsyncSuspected": false
+    },
+    "storm": {
+      "avgFps": 120,
+      "p1Fps": 98,
+      "hist": {
+        "counts": {
+          "<9": 1064,
+          "9-12": 136,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 88.667,
+          "9-12": 11.333,
+          "12-18": 0,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 1200
+      },
+      "over25Pct": 0,
+      "simMsPerFrame": 0.018,
+      "renderMsPerFrame": 0.358,
+      "calls": 96,
+      "tris": 247534,
+      "vsyncSuspected": false
+    }
+  },
+  "gates": {
+    "camp": {
+      "avgFps_ge110": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "tundra": {
+      "avgFps_ge110": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "facility": {
+      "avgFps_ge110": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "storm": {
+      "avgFps_ge110": "PASS",
+      "over25_le_0p5pct": "PASS"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+WALK M1:s1 1.6
+WALK M1:s2 81.6
+WALK M1:s3 9.4
+WALK M1:s4 3.0
+WALK M2:s1 133.4
+WALK M2:s2 0.0
+WALK M2:s3 30.2
+WALK M3:s1 91.4
+WALK M3:s2 6.0
+WALK M3:s3 9.0
+WALK M4:s1 20.9
+WALK M4:s2 0.0
+WALK M5:s1 88.7
+WALK M5:s2 9.7
+WALK M5:s3 0.0
+WALK M6:s1 58.3
+WALK M6:s2 25.8
+WALK M6:s3 5.8
+WALK M7:s1 69.8
+WALK M7:s2 0.0
+WALK M8:s1 116.3
+WALK M8:s2 1.8
+WALK M8:s3 3.2
+WALK M9:s1 20.3
+WALK M9:s2 10.4
+WALK M10:s1 224.9
+WALK M10:s2 10.8
+WALK M10:s3 0.0
+WALK M11:s1 48.7
+WALK M11:s2 13.2
+WALK M11:s3 4.4
+WALK M12:s1 69.2
+WALK M12:s2 6.0
+WALK M12:s3 0.0
+WALK M13:s1 120.0
+WALK M13:s2 1.5
+WALK M14:s1 103.1
+WALK M14:s2 13.4
+WALK M14:s3 0.0
+WALK M15:s1 68.9
+WALK M15:s2 4.6
+WALK M16:s1 40.2
+WALK M16:s2 24.3
+WALK M16:s3 9.9
+WALK M17:s1 115.7
+WALK M17:s2 8.3
+WALK M17:s3 4.2
+WALK M17:s4 0.0
+WALK M18:s1 74.9
+WALK M18:s2 3.3
+✖ six-chapter navigation: physical walking through every objective, door and exit (1610.088042ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1647.977667
+
+✖ failing tests:
+
+test at test/e2e-mainline.test.js:10:1
+✖ six-chapter navigation: physical walking through every objective, door and exit (1610.088042ms)
+  AssertionError [ERR_ASSERTION]: M19:s1
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file://<repo>/test/e2e-mainline.test.js:50:14)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.start (node:internal/test_runner/test:1242:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

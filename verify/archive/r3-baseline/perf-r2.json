@@ -1,0 +1,47 @@
+{
+  "date": "R2-after-visual-upgrade",
+  "camp": {
+    "avg": 97.5,
+    "p1": 56.5,
+    "min": 23.5,
+    "info": {
+      "calls": 49,
+      "tris": 119642,
+      "geoms": 69,
+      "tex": 1
+    }
+  },
+  "tundra": {
+    "avg": 109.2,
+    "p1": 56.8,
+    "min": 40.2,
+    "info": {
+      "calls": 60,
+      "tris": 121098,
+      "geoms": 69,
+      "tex": 1
+    }
+  },
+  "facility": {
+    "avg": 100.6,
+    "p1": 56.8,
+    "min": 39.8,
+    "info": {
+      "calls": 57,
+      "tris": 120814,
+      "geoms": 69,
+      "tex": 1
+    }
+  },
+  "storm": {
+    "avg": 101.7,
+    "p1": 56.8,
+    "min": 39.5,
+    "info": {
+      "calls": 67,
+      "tris": 122686,
+      "geoms": 69,
+      "tex": 1
+    }
+  }
+}

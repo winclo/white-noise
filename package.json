@@ -1,0 +1,24 @@
+{
+  "name": "white-noise",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WHITE NOISE — Zero-dependency continuous-world Arctic FPS in vanilla ES Modules + Three.js, with a headless deterministic simulation core and Chrome CDP verification.",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "test:campaign": "node tools/campaign-audit.mjs && node --test --test-concurrency=1 test/campaign.test.js test/chapters.test.js test/e2e-mainline.test.js",
+    "test:all": "node tools/test-all.mjs all",
+    "test": "node tools/test-all.mjs quick",
+    "verify": "npm run test:all",
+    "accept": "node tools/accept.mjs",
+    "realinput": "node tools/realinput.mjs",
+    "accept:hands": "node tools/first-person-accept.mjs",
+    "review:hands": "node tools/viewmodel-studio.mjs",
+    "report": "node tools/report.mjs",
+    "perf": "node tools/perf.mjs",
+    "test:long": "node tools/test-all.mjs long",
+    "release-lock": "node tools/release-lock.mjs",
+    "benchmark": "node tools/benchmark.mjs"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,34 @@
+{
+  "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "buildHashShort": "2782a6b5d038",
+  "timestamp": "2026-09-26T00:31:36.188Z",
+  "command": "node tools/guide-accept.mjs",
+  "toolVersion": "R9.1",
+  "at": "2026-09-26T00:31:36.188Z",
+  "steps": [
+    {
+      "step": "N1 标记在场+目标行距离",
+      "result": "PASS ◆ 抵达哨兵雷达站 · 529m"
+    },
+    {
+      "step": "N2 屏内标记",
+      "result": "PASS"
+    },
+    {
+      "step": "N3 背对边缘钳制",
+      "result": "PASS"
+    },
+    {
+      "step": "N4 近距隐藏",
+      "result": "PASS"
+    },
+    {
+      "step": "N5 地图目标菱形+虚线+居中",
+      "result": "PASS lit=8004 cyan=22"
+    },
+    {
+      "step": "N6 console零错误",
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-09-17T02:56:34.695Z",
+  "results": [
+    {
+      "name": "I0 初始态（未用 debug 启动）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "{\"running\":true,\"locked\":false}"
+    },
+    {
+      "name": "I1 Pointer Lock（真实点击）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "{\"locked\":true,\"isCanvas\":true,\"running\":true}"
+    },
+    {
+      "name": "I2 AudioContext（真实手势后）",
+      "layer": "AUDIO",
+      "result": "PASS",
+      "detail": "{\"created\":true,\"state\":\"running\",\"sampleRate\":48000,\"masterGain\":0.5,\"wind\":true,\"windGain\":0.08867274969816208,\"currentTime\":1.67}"
+    },
+    {
+      "name": "I3 相对鼠标 → 相机旋转",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "Δyaw=-0.264 pitch=0.409"
+    },
+    {
+      "name": "I4 WASD 前进 → 位移",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "mid=1.26m total=5.40m"
+    },
+    {
+      "name": "I5 Sprint",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "walk=3.41 run=6.21 m/s"
+    },
+    {
+      "name": "I6 Crouch",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "crouchAmt=1.00"
+    },
+    {
+      "name": "I7 ADS（真实右键）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "fov 75→58.59→75 pose={\"x\":0.002565993385888106,\"y\":-0.14485029911582128,\"z\":-0.34}"
+    },
+    {
+      "name": "I8 Fire（真实点击）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "mag 29→27 shots+2 recoil=0.0000"
+    },
+    {
+      "name": "I9 Reload（真实 R）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "mid=5 reloading=1.57 end=30"
+    },
+    {
+      "name": "I10 Weapon switch（真实 3）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "weapon=sg"
+    },
+    {
+      "name": "I11 Interact（真实 E，范围内外）",
+      "layer": "REAL INPUT",
+      "result": "PASS",
+      "detail": "charges 3→2（范围内）→2（越界不触发）"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "buildHashShort": "2782a6b5d038",
+  "timestamp": "2026-09-26T00:31:47.065Z",
+  "command": "node tools/visual.mjs + manual screenshot and first-person review",
+  "toolVersion": "R9.1",
+  "reviewer": "Codex screenshot review",
+  "visualScoreOutOf10": 6.6,
+  "scoreBasis": "六个视觉维度等权平均；阶段性自评，非商业 3A 综合评分",
+  "gates": {
+    "G18_radar": true,
+    "G19_trees": true,
+    "G20_heroRoom": false
+  },
+  "shots": {
+    "r5-radar-R1-clear-front": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-radar-R1-clear-front.png",
+      "calls": 887,
+      "tris": 1383021,
+      "notes": "雷达锅与塔身可辨；坡顶遮住站房，接近路线的建筑构图仍弱。"
+    },
+    "r5-radar-R2-clear-side": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-radar-R2-clear-side.png",
+      "calls": 565,
+      "tris": 1044129,
+      "notes": "侧面轮廓可读；锅背网架稀疏，仍有程序几何感。"
+    },
+    "r5-radar-R3-backlight": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-radar-R3-backlight.png",
+      "calls": 352,
+      "tris": 940243,
+      "notes": "逆光仍可找到雷达地标；前景储罐和设施资产偏简化。"
+    },
+    "r5-radar-R4-storm": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-radar-R4-storm.png",
+      "calls": 790,
+      "tris": 1299157,
+      "notes": "暴风雪中的站房可辨；该机位看不到雷达锅，不能证明暴雪锅面细节。"
+    },
+    "r5-tree-T50": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-tree-T50.png",
+      "calls": 432,
+      "tris": 980040,
+      "notes": "远景不再由锥体主导；冠形和层距仍重复。"
+    },
+    "r5-tree-T20": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-tree-T20.png",
+      "calls": 422,
+      "tris": 939794,
+      "notes": "针叶贴图增加枝簇层次；树冠轮廓和卡片排列仍过于规则。"
+    },
+    "r5-tree-T5": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-tree-T5.png",
+      "calls": 584,
+      "tris": 1123868,
+      "notes": "近景针叶和树干连续，无锥形白树梢；枝层重复、枯树直杆仍需改造。"
+    },
+    "r5-k7-facade": {
+      "verdict": "readable",
+      "file": "verify/shots/r5-k7-facade.png",
+      "calls": 646,
+      "tris": 993649,
+      "notes": "入口立柱、通风格栅和高层增强地标；固定近机位裁到屋顶，补充全景见 r25-k7.png。"
+    },
+    "r6-k7-hero-airlock": {
+      "verdict": "needs-art-pass",
+      "file": "verify/shots/r6-k7-hero-airlock.png",
+      "calls": 541,
+      "tris": 971318,
+      "notes": "大厅净高和中心核心轴线更明确；柱体和部分箱体仍有占位体量感。"
+    },
+    "r6-k7-hero-hall-west": {
+      "verdict": "needs-art-pass",
+      "file": "verify/shots/r6-k7-hero-hall-west.png",
+      "calls": 865,
+      "tris": 851583,
+      "notes": "控制区与设备落地改善；大面积墙板、柱子和导入资产的精度不统一。"
+    },
+    "r6-k7-hero-hall-east": {
+      "verdict": "needs-art-pass",
+      "file": "verify/shots/r6-k7-hero-hall-east.png",
+      "calls": 389,
+      "tris": 838486,
+      "notes": "玻璃设备间和通道关系可读；设备/墙面的尺度、纹理和细节仍不足。"
+    },
+    "r6-k7-hero-hall-powered": {
+      "verdict": "needs-art-pass",
+      "file": "verify/shots/r6-k7-hero-hall-powered.png",
+      "calls": 504,
+      "tris": 905455,
+      "notes": "核心、玻璃隔间、供电标识形成焦点；地坪/墙柱及核心资产精度不统一，G20 仍不通过。"
+    }
+  },
+  "firstPerson": {
+    "ar": "袖管和握持改善，标准镜仍为简化的镀膜圆片，缺真实透视光学。",
+    "sg": "袖口连续、托枪拇指改善，但基础网格存在鼓包/融化感。",
+    "sniper": "高光噪声压低，基础硬表面精度和换弹手部表演仍不足。"
+  },
+  "motion": {
+    "file": "verify/motion/r25-gait.mp4",
+    "scope": "受控起步、行走、减速和站定；未替代真人实战/坡面转向评审"
+  },
+  "remaining": [
+    "K-7 大厅墙柱设备和雷达站建筑仍有占位造型，G20 FAIL",
+    "第一人称 SG/SN 基础拓扑、真实标准镜和逐枪骨骼换弹仍需制作",
+    "敌人转身、急停、侧步与掩体过渡动画不足",
+    "树冠重复，营地/地形缺局部叙事与材质过渡",
+    "固定性能门槛中营地、K-7 室内和交火帧率未通过；真人体验仍待验收"
+  ]
+}

@@ -1,0 +1,1328 @@
+{
+  "kind": "campaign-layout-audit",
+  "missions": [
+    {
+      "id": "M1",
+      "title": "出发前的名单",
+      "chapter": 1,
+      "objectives": [
+        {
+          "key": "M1:s1",
+          "kind": "interact",
+          "x": -5,
+          "z": 270,
+          "reachable": true,
+          "approach": [
+            -3.75,
+            272.25
+          ],
+          "routeM": 2
+        },
+        {
+          "key": "M1:s2",
+          "kind": "move",
+          "x": -78,
+          "z": 240,
+          "reachable": true,
+          "approach": [
+            -72.75,
+            240.75
+          ],
+          "routeM": 82
+        },
+        {
+          "key": "M1:s3",
+          "kind": "clear",
+          "x": -78,
+          "z": 228,
+          "reachable": true,
+          "approach": [
+            -77.25,
+            233.25
+          ],
+          "routeM": 9
+        },
+        {
+          "key": "M1:s4",
+          "kind": "interact",
+          "x": -76,
+          "z": 227,
+          "reachable": true,
+          "approach": [
+            -77.25,
+            228.75
+          ],
+          "routeM": 5
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "冰河渡口",
+      "chapter": 1,
+      "objectives": [
+        {
+          "key": "M2:s1",
+          "kind": "interact",
+          "x": -156,
+          "z": 138,
+          "reachable": true,
+          "approach": [
+            -155.25,
+            140.25
+          ],
+          "routeM": 133
+        },
+        {
+          "key": "M2:s2",
+          "kind": "hold",
+          "x": -156,
+          "z": 138,
+          "reachable": true,
+          "approach": [
+            -155.25,
+            140.25
+          ],
+          "routeM": 0
+        },
+        {
+          "key": "M2:s3",
+          "kind": "move",
+          "x": -170,
+          "z": 108,
+          "reachable": true,
+          "approach": [
+            -168.75,
+            113.25
+          ],
+          "routeM": 31
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "林间救援",
+      "chapter": 1,
+      "objectives": [
+        {
+          "key": "M3:s1",
+          "kind": "move",
+          "x": -264,
+          "z": 116,
+          "reachable": true,
+          "approach": [
+            -258.75,
+            114.75
+          ],
+          "routeM": 91
+        },
+        {
+          "key": "M3:s2",
+          "kind": "clear",
+          "x": -270,
+          "z": 112,
+          "reachable": true,
+          "approach": [
+            -264.75,
+            113.25
+          ],
+          "routeM": 6
+        },
+        {
+          "key": "M3:s3",
+          "kind": "interact",
+          "x": -276,
+          "z": 116,
+          "reachable": true,
+          "approach": [
+            -273.75,
+            114.75
+          ],
+          "routeM": 9
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "黑日余波",
+      "chapter": 1,
+      "objectives": [
+        {
+          "key": "M4:s1",
+          "kind": "interact",
+          "x": -286,
+          "z": 134,
+          "reachable": true,
+          "approach": [
+            -285.75,
+            131.25
+          ],
+          "routeM": 20
+        },
+        {
+          "key": "M4:s2",
+          "kind": "defend",
+          "x": -286,
+          "z": 134,
+          "reachable": true,
+          "approach": [
+            -285.75,
+            131.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "林务避风所",
+      "chapter": 1,
+      "objectives": [
+        {
+          "key": "M5:s1",
+          "kind": "move",
+          "x": -295,
+          "z": 41,
+          "reachable": true,
+          "approach": [
+            -293.25,
+            44.25
+          ],
+          "routeM": 90
+        },
+        {
+          "key": "M5:s2",
+          "kind": "interact",
+          "x": -299,
+          "z": 34,
+          "reachable": true,
+          "approach": [
+            -297.75,
+            36.75
+          ],
+          "routeM": 9
+        },
+        {
+          "key": "M5:s3",
+          "kind": "hold",
+          "x": -299,
+          "z": 34,
+          "reachable": true,
+          "approach": [
+            -297.75,
+            36.75
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "伐木场侧翼",
+      "chapter": 2,
+      "objectives": [
+        {
+          "key": "M6:s1",
+          "kind": "move",
+          "x": -299,
+          "z": -23,
+          "reachable": true,
+          "approach": [
+            -296.25,
+            -18.75
+          ],
+          "routeM": 60
+        },
+        {
+          "key": "M6:s2",
+          "kind": "clear",
+          "x": -322,
+          "z": -36,
+          "reachable": true,
+          "approach": [
+            -317.25,
+            -33.75
+          ],
+          "routeM": 26
+        },
+        {
+          "key": "M6:s3",
+          "kind": "interact",
+          "x": -318,
+          "z": -42,
+          "reachable": true,
+          "approach": [
+            -317.25,
+            -39.75
+          ],
+          "routeM": 6
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "title": "高地观测",
+      "chapter": 2,
+      "objectives": [
+        {
+          "key": "M7:s1",
+          "kind": "interact",
+          "x": -320,
+          "z": -110,
+          "reachable": true,
+          "approach": [
+            -320.25,
+            -107.25
+          ],
+          "routeM": 71
+        },
+        {
+          "key": "M7:s2",
+          "kind": "defend",
+          "x": -320,
+          "z": -110,
+          "reachable": true,
+          "approach": [
+            -320.25,
+            -107.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "title": "哨兵电源",
+      "chapter": 2,
+      "objectives": [
+        {
+          "key": "M8:s1",
+          "kind": "move",
+          "x": -228,
+          "z": -178,
+          "reachable": true,
+          "approach": [
+            -233.25,
+            -177.75
+          ],
+          "routeM": 116
+        },
+        {
+          "key": "M8:s2",
+          "kind": "clear",
+          "x": -239,
+          "z": -181,
+          "reachable": true,
+          "approach": [
+            -234.75,
+            -177.75
+          ],
+          "routeM": 2
+        },
+        {
+          "key": "M8:s3",
+          "kind": "interact",
+          "x": -230,
+          "z": -181,
+          "reachable": true,
+          "approach": [
+            -231.75,
+            -179.25
+          ],
+          "routeM": 3
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "title": "风暴窗口",
+      "chapter": 2,
+      "objectives": [
+        {
+          "key": "M9:s1",
+          "kind": "interact",
+          "x": -244.4,
+          "z": -198.4,
+          "reachable": true,
+          "approach": [
+            -245.25,
+            -195.75
+          ],
+          "routeM": 23
+        },
+        {
+          "key": "M9:s2",
+          "kind": "defend",
+          "x": -248,
+          "z": -181,
+          "reachable": true,
+          "approach": [
+            -245.25,
+            -185.25
+          ],
+          "routeM": 11
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "北线通行证",
+      "chapter": 2,
+      "objectives": [
+        {
+          "key": "M10:s1",
+          "kind": "move",
+          "x": -177,
+          "z": -236,
+          "reachable": true,
+          "approach": [
+            -171.75,
+            -236.25
+          ],
+          "routeM": 226
+        },
+        {
+          "key": "M10:s2",
+          "kind": "interact",
+          "x": -181,
+          "z": -245,
+          "reachable": true,
+          "approach": [
+            -180.75,
+            -242.25
+          ],
+          "routeM": 12
+        },
+        {
+          "key": "M10:s3",
+          "kind": "hold",
+          "x": -181,
+          "z": -245,
+          "reachable": true,
+          "approach": [
+            -180.75,
+            -242.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "脱轨列车",
+      "chapter": 3,
+      "objectives": [
+        {
+          "key": "M11:s1",
+          "kind": "move",
+          "x": -140,
+          "z": -265,
+          "reachable": true,
+          "approach": [
+            -141.75,
+            -260.25
+          ],
+          "routeM": 50
+        },
+        {
+          "key": "M11:s2",
+          "kind": "clear",
+          "x": -136,
+          "z": -278,
+          "reachable": true,
+          "approach": [
+            -138.75,
+            -273.75
+          ],
+          "routeM": 14
+        },
+        {
+          "key": "M11:s3",
+          "kind": "interact",
+          "x": -130,
+          "z": -274,
+          "reachable": true,
+          "approach": [
+            -132.75,
+            -273.75
+          ],
+          "routeM": 6
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "山口回声",
+      "chapter": 3,
+      "objectives": [
+        {
+          "key": "M12:s1",
+          "kind": "clear",
+          "x": -64,
+          "z": -291,
+          "reachable": true,
+          "approach": [
+            -68.25,
+            -288.75
+          ],
+          "routeM": 71
+        },
+        {
+          "key": "M12:s2",
+          "kind": "interact",
+          "x": -61,
+          "z": -288,
+          "reachable": true,
+          "approach": [
+            -63.75,
+            -288.75
+          ],
+          "routeM": 5
+        },
+        {
+          "key": "M12:s3",
+          "kind": "hold",
+          "x": -61,
+          "z": -288,
+          "reachable": true,
+          "approach": [
+            -63.75,
+            -288.75
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "title": "长波上线",
+      "chapter": 3,
+      "objectives": [
+        {
+          "key": "M13:s1",
+          "kind": "interact",
+          "x": 45,
+          "z": -318,
+          "reachable": true,
+          "approach": [
+            44.25,
+            -315.75
+          ],
+          "routeM": 123
+        },
+        {
+          "key": "M13:s2",
+          "kind": "defend",
+          "x": 43,
+          "z": -322,
+          "reachable": true,
+          "approach": [
+            44.25,
+            -317.25
+          ],
+          "routeM": 2
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "title": "不该出现的应答",
+      "chapter": 3,
+      "objectives": [
+        {
+          "key": "M14:s1",
+          "kind": "move",
+          "x": 130,
+          "z": -267,
+          "reachable": true,
+          "approach": [
+            125.25,
+            -264.75
+          ],
+          "routeM": 103
+        },
+        {
+          "key": "M14:s2",
+          "kind": "interact",
+          "x": 126,
+          "z": -276,
+          "reachable": true,
+          "approach": [
+            126.75,
+            -273.75
+          ],
+          "routeM": 14
+        },
+        {
+          "key": "M14:s3",
+          "kind": "hold",
+          "x": 126,
+          "z": -276,
+          "reachable": true,
+          "approach": [
+            126.75,
+            -273.75
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "title": "东行转移",
+      "chapter": 3,
+      "objectives": [
+        {
+          "key": "M15:s1",
+          "kind": "clear",
+          "x": 160,
+          "z": -214,
+          "reachable": true,
+          "approach": [
+            162.75,
+            -218.25
+          ],
+          "routeM": 70
+        },
+        {
+          "key": "M15:s2",
+          "kind": "interact",
+          "x": 156,
+          "z": -215,
+          "reachable": true,
+          "approach": [
+            158.25,
+            -216.75
+          ],
+          "routeM": 5
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "title": "无线电静默",
+      "chapter": 4,
+      "objectives": [
+        {
+          "key": "M16:s1",
+          "kind": "move",
+          "x": 200,
+          "z": -207,
+          "reachable": true,
+          "approach": [
+            195.75,
+            -209.25
+          ],
+          "routeM": 41
+        },
+        {
+          "key": "M16:s2",
+          "kind": "move",
+          "x": 216,
+          "z": -228,
+          "reachable": true,
+          "approach": [
+            212.25,
+            -224.25
+          ],
+          "routeM": 22
+        },
+        {
+          "key": "M16:s3",
+          "kind": "interact",
+          "x": 223,
+          "z": -221,
+          "reachable": true,
+          "approach": [
+            221.25,
+            -222.75
+          ],
+          "routeM": 9
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "title": "名单上的人",
+      "chapter": 4,
+      "objectives": [
+        {
+          "key": "M17:s1",
+          "kind": "move",
+          "x": 300,
+          "z": -143,
+          "reachable": true,
+          "approach": [
+            294.75,
+            -143.25
+          ],
+          "routeM": 118
+        },
+        {
+          "key": "M17:s2",
+          "kind": "clear",
+          "x": 300,
+          "z": -156,
+          "reachable": true,
+          "approach": [
+            299.25,
+            -150.75
+          ],
+          "routeM": 9
+        },
+        {
+          "key": "M17:s3",
+          "kind": "interact",
+          "x": 296,
+          "z": -157,
+          "reachable": true,
+          "approach": [
+            297.75,
+            -155.25
+          ],
+          "routeM": 5
+        },
+        {
+          "key": "M17:s4",
+          "kind": "hold",
+          "x": 296,
+          "z": -157,
+          "reachable": true,
+          "approach": [
+            297.75,
+            -155.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "title": "东翼断眼",
+      "chapter": 4,
+      "objectives": [
+        {
+          "key": "M18:s1",
+          "kind": "clear",
+          "x": 340,
+          "z": -90,
+          "reachable": true,
+          "approach": [
+            339.75,
+            -95.25
+          ],
+          "routeM": 77
+        },
+        {
+          "key": "M18:s2",
+          "kind": "interact",
+          "x": 336,
+          "z": -89,
+          "reachable": true,
+          "approach": [
+            338.25,
+            -90.75
+          ],
+          "routeM": 5
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "title": "黑暗中的电机",
+      "chapter": 4,
+      "objectives": [
+        {
+          "key": "M19:s1",
+          "kind": "move",
+          "x": 300,
+          "z": -28,
+          "reachable": true,
+          "approach": [
+            300.75,
+            -24.75
+          ],
+          "routeM": 134
+        },
+        {
+          "key": "M19:s2",
+          "kind": "clear",
+          "x": 300,
+          "z": -32,
+          "reachable": true,
+          "approach": [
+            300.75,
+            -27.75
+          ],
+          "routeM": 3
+        },
+        {
+          "key": "M19:s3",
+          "kind": "interact",
+          "x": 293.2,
+          "z": -31.1,
+          "reachable": true,
+          "approach": [
+            296.25,
+            -30.75
+          ],
+          "routeM": 6
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "title": "活人的证词",
+      "chapter": 4,
+      "objectives": [
+        {
+          "key": "M20:s1",
+          "kind": "interact",
+          "x": 308.2,
+          "z": -36.6,
+          "reachable": true,
+          "approach": [
+            308.25,
+            -38.25
+          ],
+          "routeM": 18
+        },
+        {
+          "key": "M20:s2",
+          "kind": "hold",
+          "x": 307,
+          "z": -36,
+          "reachable": true,
+          "approach": [
+            308.25,
+            -38.25
+          ],
+          "routeM": 0
+        },
+        {
+          "key": "M20:s3",
+          "kind": "move",
+          "x": 314,
+          "z": -17,
+          "reachable": true,
+          "approach": [
+            309.75,
+            -15.75
+          ],
+          "routeM": 39
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "title": "维护通道",
+      "chapter": 5,
+      "objectives": [
+        {
+          "key": "M21:s1",
+          "kind": "interact",
+          "x": 314,
+          "z": -17,
+          "reachable": true,
+          "approach": [
+            311.25,
+            -15.75
+          ],
+          "routeM": 2
+        },
+        {
+          "key": "M21:s2",
+          "kind": "move",
+          "x": 335,
+          "z": 4,
+          "reachable": true,
+          "approach": [
+            330.75,
+            0.75
+          ],
+          "routeM": 26
+        },
+        {
+          "key": "M21:s3",
+          "kind": "move",
+          "x": 336,
+          "z": 32,
+          "reachable": true,
+          "approach": [
+            335.25,
+            27.75
+          ],
+          "routeM": 28
+        }
+      ]
+    },
+    {
+      "id": "M22",
+      "title": "冻土岩芯",
+      "chapter": 5,
+      "objectives": [
+        {
+          "key": "M22:s1",
+          "kind": "clear",
+          "x": 350,
+          "z": 35,
+          "reachable": true,
+          "approach": [
+            345.75,
+            33.75
+          ],
+          "routeM": 18
+        },
+        {
+          "key": "M22:s2",
+          "kind": "interact",
+          "x": 347,
+          "z": 37,
+          "reachable": true,
+          "approach": [
+            345.75,
+            35.25
+          ],
+          "routeM": 2
+        },
+        {
+          "key": "M22:s3",
+          "kind": "defend",
+          "x": 347,
+          "z": 37,
+          "reachable": true,
+          "approach": [
+            345.75,
+            35.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M23",
+      "title": "采石货场",
+      "chapter": 5,
+      "objectives": [
+        {
+          "key": "M23:s1",
+          "kind": "move",
+          "x": 301,
+          "z": 128,
+          "reachable": true,
+          "approach": [
+            303.75,
+            123.75
+          ],
+          "routeM": 106
+        },
+        {
+          "key": "M23:s2",
+          "kind": "clear",
+          "x": 306,
+          "z": 142,
+          "reachable": true,
+          "approach": [
+            303.75,
+            137.25
+          ],
+          "routeM": 14
+        },
+        {
+          "key": "M23:s3",
+          "kind": "interact",
+          "x": 302,
+          "z": 139,
+          "reachable": true,
+          "approach": [
+            303.75,
+            137.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M24",
+      "title": "冷却回路",
+      "chapter": 5,
+      "objectives": [
+        {
+          "key": "M24:s1",
+          "kind": "interact",
+          "x": 191,
+          "z": 94,
+          "reachable": true,
+          "approach": [
+            192.75,
+            95.25
+          ],
+          "routeM": 131
+        },
+        {
+          "key": "M24:s2",
+          "kind": "interact",
+          "x": 170,
+          "z": 84,
+          "reachable": true,
+          "approach": [
+            171.75,
+            86.25
+          ],
+          "routeM": 23
+        },
+        {
+          "key": "M24:s3",
+          "kind": "defend",
+          "x": 178,
+          "z": 92,
+          "reachable": true,
+          "approach": [
+            174.75,
+            87.75
+          ],
+          "routeM": 3
+        }
+      ]
+    },
+    {
+      "id": "M25",
+      "title": "断开反馈",
+      "chapter": 5,
+      "objectives": [
+        {
+          "key": "M25:s1",
+          "kind": "move",
+          "x": 142,
+          "z": -11,
+          "reachable": true,
+          "approach": [
+            144.75,
+            -6.75
+          ],
+          "routeM": 107
+        },
+        {
+          "key": "M25:s2",
+          "kind": "interact",
+          "x": 138,
+          "z": -25,
+          "reachable": true,
+          "approach": [
+            140.25,
+            -23.25
+          ],
+          "routeM": 17
+        },
+        {
+          "key": "M25:s3",
+          "kind": "hold",
+          "x": 138,
+          "z": -25,
+          "reachable": true,
+          "approach": [
+            140.25,
+            -23.25
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M26",
+      "title": "频率之钥",
+      "chapter": 6,
+      "objectives": [
+        {
+          "key": "M26:s1",
+          "kind": "clear",
+          "x": 92,
+          "z": -140,
+          "reachable": true,
+          "approach": [
+            95.25,
+            -135.75
+          ],
+          "routeM": 131
+        },
+        {
+          "key": "M26:s2",
+          "kind": "interact",
+          "x": 88,
+          "z": -140,
+          "reachable": true,
+          "approach": [
+            90.75,
+            -138.75
+          ],
+          "routeM": 5
+        },
+        {
+          "key": "M26:s3",
+          "kind": "hold",
+          "x": 88,
+          "z": -140,
+          "reachable": true,
+          "approach": [
+            90.75,
+            -138.75
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M27",
+      "title": "山脊双锁",
+      "chapter": 6,
+      "objectives": [
+        {
+          "key": "M27:s1",
+          "kind": "clear",
+          "x": 68,
+          "z": -254,
+          "reachable": true,
+          "approach": [
+            71.25,
+            -249.75
+          ],
+          "routeM": 119
+        },
+        {
+          "key": "M27:s2",
+          "kind": "interact",
+          "x": 85,
+          "z": -251,
+          "reachable": true,
+          "approach": [
+            83.25,
+            -249.75
+          ],
+          "routeM": 12
+        },
+        {
+          "key": "M27:s3",
+          "kind": "interact",
+          "x": 55,
+          "z": -261,
+          "reachable": true,
+          "approach": [
+            57.75,
+            -260.25
+          ],
+          "routeM": 28
+        }
+      ]
+    },
+    {
+      "id": "M28",
+      "title": "核心隔离环",
+      "chapter": 6,
+      "objectives": [
+        {
+          "key": "M28:s1",
+          "kind": "move",
+          "x": 0,
+          "z": -341,
+          "reachable": true,
+          "approach": [
+            -2.25,
+            -336.75
+          ],
+          "routeM": 105
+        },
+        {
+          "key": "M28:s2",
+          "kind": "clear",
+          "x": 0,
+          "z": -352,
+          "reachable": true,
+          "approach": [
+            -2.25,
+            -347.25
+          ],
+          "routeM": 11
+        },
+        {
+          "key": "M28:s3",
+          "kind": "interact",
+          "x": -22,
+          "z": -361,
+          "reachable": true,
+          "approach": [
+            -20.25,
+            -359.25
+          ],
+          "routeM": 22
+        },
+        {
+          "key": "M28:s4",
+          "kind": "interact",
+          "x": 22,
+          "z": -361,
+          "reachable": true,
+          "approach": [
+            20.25,
+            -359.25
+          ],
+          "routeM": 41
+        }
+      ]
+    },
+    {
+      "id": "M29",
+      "title": "白噪之巢",
+      "chapter": 6,
+      "objectives": [
+        {
+          "key": "M29:s1",
+          "kind": "clear",
+          "x": 0,
+          "z": -399,
+          "reachable": true,
+          "approach": [
+            3.75,
+            -395.25
+          ],
+          "routeM": 40
+        },
+        {
+          "key": "M29:s2",
+          "kind": "interact",
+          "x": 0,
+          "z": -406,
+          "reachable": true,
+          "approach": [
+            2.25,
+            -405.75
+          ],
+          "routeM": 17
+        },
+        {
+          "key": "M29:s3",
+          "kind": "defend",
+          "x": 0,
+          "z": -404,
+          "reachable": true,
+          "approach": [
+            2.25,
+            -405.75
+          ],
+          "routeM": 0
+        }
+      ]
+    },
+    {
+      "id": "M30",
+      "title": "静默广播",
+      "chapter": 6,
+      "objectives": [
+        {
+          "key": "M30:s1",
+          "kind": "interact",
+          "x": 1,
+          "z": -406,
+          "reachable": true,
+          "approach": [
+            2.25,
+            -405.75
+          ],
+          "routeM": 0
+        },
+        {
+          "key": "M30:s2",
+          "kind": "hold",
+          "x": 1,
+          "z": -406,
+          "reachable": true,
+          "approach": [
+            2.25,
+            -405.75
+          ],
+          "routeM": 0
+        },
+        {
+          "key": "M30:s3",
+          "kind": "move",
+          "x": -72,
+          "z": -330,
+          "reachable": true,
+          "approach": [
+            -66.75,
+            -330.75
+          ],
+          "routeM": 114
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "失联的补给线",
+      "routeM": 487,
+      "maxLegM": 133,
+      "sites": 5,
+      "enemies": 6,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 42
+    },
+    {
+      "chapter": 2,
+      "title": "哨兵之眼",
+      "routeM": 555,
+      "maxLegM": 226,
+      "sites": 4,
+      "enemies": 12,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 78
+    },
+    {
+      "chapter": 3,
+      "title": "错误的归航",
+      "routeM": 461,
+      "maxLegM": 123,
+      "sites": 5,
+      "enemies": 12,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 68
+    },
+    {
+      "chapter": 4,
+      "title": "仿声者",
+      "routeM": 486,
+      "maxLegM": 134,
+      "sites": 4,
+      "enemies": 7,
+      "patrol": 2,
+      "alarmExtra": 2,
+      "holdSeconds": 24
+    },
+    {
+      "chapter": 5,
+      "title": "深钻计划",
+      "routeM": 474,
+      "maxLegM": 131,
+      "sites": 4,
+      "enemies": 13,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 88
+    },
+    {
+      "chapter": 6,
+      "title": "最后的静默",
+      "routeM": 644,
+      "maxLegM": 131,
+      "sites": 5,
+      "enemies": 19,
+      "patrol": 0,
+      "alarmExtra": 0,
+      "holdSeconds": 86
+    }
+  ]
+}

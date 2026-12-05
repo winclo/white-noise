@@ -1,0 +1,67 @@
+FLOW M1
+FLOW M2
+FLOW M3
+FLOW M4
+FLOW M5
+FLOW M6
+FLOW M7
+FLOW M8
+FLOW M9
+FLOW M10
+FLOW M11
+FLOW M12
+FLOW M13
+FLOW M14
+FLOW M15
+FLOW M16
+FLOW M17
+FLOW M18
+FLOW M19
+FLOW M20
+FLOW M21
+FLOW M22
+FLOW M23
+FLOW M24
+FLOW M25
+FLOW M26
+FLOW M27
+FLOW M28
+FLOW M29
+FLOW M30
+✔ six chapters: 30 missions, one active chain, all interactions share exact target coordinates (1164.720542ms)
+✔ interaction and clear gates reject future, remote and empty-room completion (1177.125917ms)
+✔ defense pauses away, survives reload and cannot finish with attackers alive (2295.526834ms)
+✔ stealth has a recoverable alarm branch and changes east-wing reinforcements (2308.535875ms)
+✔ v1 save migration retains equipment, advances to same chapter and keeps original snapshot (2.273166ms)
+✖ all 30 mission transitions: actual interaction API, finite encounters, saved defense clocks and only one finale (9141.055542ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16142.565208
+
+✖ failing tests:
+
+test at test/campaign.test.js:67:1
+✖ all 30 mission transitions: actual interaction API, finite encounters, saved defense clocks and only one finale (9141.055542ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  5 !== 6
+  
+      at TestContext.<anonymous> (file://<repo>/test/campaign.test.js:99:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 5,
+    expected: 6,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

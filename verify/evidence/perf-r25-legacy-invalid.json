@@ -1,0 +1,189 @@
+{
+  "buildHash": "473b973381ff127f86632685f2be371d46bc2d4be907198bd1267fbe19dfcacc",
+  "buildHashShort": "473b973381ff",
+  "timestamp": "2026-09-26T00:11:04.554Z",
+  "command": "npm run perf",
+  "toolVersion": "R9.1",
+  "scenes": {
+    "camp": {
+      "avgFps": 82.8,
+      "p1Fps": 56.8,
+      "hist": {
+        "counts": {
+          "<9": 412,
+          "9-12": 46,
+          "12-18": 368,
+          "18-25": 0,
+          ">25": 2
+        },
+        "pct": {
+          "<9": 49.758,
+          "9-12": 5.556,
+          "12-18": 44.444,
+          "18-25": 0,
+          ">25": 0.242
+        },
+        "n": 828
+      },
+      "over25Pct": 0.242,
+      "simMsPerFrame": 0.101,
+      "renderMsPerFrame": 5.014,
+      "calls": 982,
+      "tris": 1423806,
+      "vsyncSuspected": false,
+      "blankFpsBefore": 78,
+      "coLoad": false,
+      "sceneContention": false
+    },
+    "tundra": {
+      "avgFps": 88.3,
+      "p1Fps": 57.5,
+      "hist": {
+        "counts": {
+          "<9": 519,
+          "9-12": 57,
+          "12-18": 304,
+          "18-25": 1,
+          ">25": 3
+        },
+        "pct": {
+          "<9": 58.71,
+          "9-12": 6.448,
+          "12-18": 34.389,
+          "18-25": 0.113,
+          ">25": 0.339
+        },
+        "n": 884
+      },
+      "over25Pct": 0.339,
+      "simMsPerFrame": 0.148,
+      "renderMsPerFrame": 3.492,
+      "calls": 1063,
+      "tris": 1505176,
+      "vsyncSuspected": false,
+      "blankFpsBefore": 78,
+      "coLoad": false,
+      "sceneContention": false
+    },
+    "facility": {
+      "avgFps": 87.8,
+      "p1Fps": 56.8,
+      "hist": {
+        "counts": {
+          "<9": 500,
+          "9-12": 57,
+          "12-18": 322,
+          "18-25": 0,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 56.883,
+          "9-12": 6.485,
+          "12-18": 36.633,
+          "18-25": 0,
+          ">25": 0
+        },
+        "n": 879
+      },
+      "over25Pct": 0,
+      "simMsPerFrame": 0.168,
+      "renderMsPerFrame": 2.719,
+      "calls": 1063,
+      "tris": 1505176,
+      "vsyncSuspected": false,
+      "blankFpsBefore": 78,
+      "coLoad": false,
+      "sceneContention": false
+    },
+    "storm": {
+      "avgFps": 99.4,
+      "p1Fps": 57.8,
+      "hist": {
+        "counts": {
+          "<9": 737,
+          "9-12": 53,
+          "12-18": 204,
+          "18-25": 0,
+          ">25": 1
+        },
+        "pct": {
+          "<9": 74.07,
+          "9-12": 5.327,
+          "12-18": 20.503,
+          "18-25": 0,
+          ">25": 0.101
+        },
+        "n": 995
+      },
+      "over25Pct": 0.101,
+      "simMsPerFrame": 0.132,
+      "renderMsPerFrame": 3.051,
+      "calls": 548,
+      "tris": 1043704,
+      "vsyncSuspected": false,
+      "blankFpsBefore": 78,
+      "coLoad": false,
+      "sceneContention": false
+    },
+    "combat": {
+      "avgFps": 85.9,
+      "p1Fps": 56.8,
+      "hist": {
+        "counts": {
+          "<9": 454,
+          "9-12": 64,
+          "12-18": 340,
+          "18-25": 1,
+          ">25": 0
+        },
+        "pct": {
+          "<9": 52.852,
+          "9-12": 7.451,
+          "12-18": 39.581,
+          "18-25": 0.116,
+          ">25": 0
+        },
+        "n": 859
+      },
+      "over25Pct": 0,
+      "simMsPerFrame": 0.069,
+      "renderMsPerFrame": 5.155,
+      "calls": 1065,
+      "tris": 1505178,
+      "vsyncSuspected": false,
+      "blankFpsBefore": 78,
+      "coLoad": false,
+      "sceneContention": false
+    }
+  },
+  "gates": {
+    "camp": {
+      "avgFps_ge110_scaled": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "tundra": {
+      "avgFps_ge110_scaled": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "facility": {
+      "avgFps_ge110_scaled": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "storm": {
+      "avgFps_ge110_scaled": "PASS",
+      "over25_le_0p5pct": "PASS"
+    },
+    "combat": {
+      "avgFps_ge110_scaled": "PASS",
+      "over25_le_0p5pct": "PASS",
+      "note": "combat gate: avg>=105, >25ms<=1% (R7 PHASE 17)"
+    }
+  },
+  "envContention": false,
+  "blankFps": 78,
+  "systemLoad": {
+    "load1": 5.291015625,
+    "cpuN": 10
+  },
+  "blankFpsAfter": null
+}

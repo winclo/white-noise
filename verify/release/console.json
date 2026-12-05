@@ -1,0 +1,12 @@
+{
+  "buildHash": "2782a6b5d0382b602b259e205045edc8e4aaaa41683f4f82df303ef4a9d4dd84",
+  "buildHashShort": "2782a6b5d038",
+  "timestamp": "2026-09-26T00:31:03.539Z",
+  "command": "release-verify console",
+  "toolVersion": "R9.1",
+  "errors": [],
+  "warns": [],
+  "gates": {
+    "zeroErrors": "PASS"
+  }
+}

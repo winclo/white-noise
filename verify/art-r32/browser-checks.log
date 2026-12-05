@@ -1,0 +1,172 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "name": "three skinned hand pairs loaded",
+      "pass": true
+    },
+    {
+      "name": "first gameplay viewmodel has settled before input",
+      "pass": true
+    },
+    {
+      "name": "ar reload completes",
+      "pass": true
+    },
+    {
+      "name": "ar trusted fire consumes ammunition",
+      "pass": true
+    },
+    {
+      "name": "sg reload completes",
+      "pass": true
+    },
+    {
+      "name": "sg trusted fire consumes ammunition",
+      "pass": true
+    },
+    {
+      "name": "pump and support hand move together",
+      "pass": true
+    },
+    {
+      "name": "sniper reload completes",
+      "pass": true
+    },
+    {
+      "name": "sniper trusted fire consumes ammunition",
+      "pass": true
+    },
+    {
+      "name": "sniper scope remains latched after a separate click to fire",
+      "pass": true
+    },
+    {
+      "name": "ar-hip finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "ar-ads finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "ar-reload-out finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "ar-reload-in finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "ar-restored finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "ar-fire finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sg-hip finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sg-ads finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sg-reload-out finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sg-reload-in finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sg-restored finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sg-fire finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sniper-hip finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sniper-ads finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sniper-reload-out finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sniper-reload-in finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sniper-restored finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "sniper-fire finite, fixed arm lengths",
+      "pass": true
+    },
+    {
+      "name": "captured poses need no more than 3.5 cm of shoulder advance",
+      "pass": true
+    },
+    {
+      "name": "ordinary grips keep wrists below 35 degrees of bend",
+      "pass": true
+    },
+    {
+      "name": "ordinary grips retain a bent elbow instead of a fully extended arm",
+      "pass": true
+    },
+    {
+      "name": "reload and firing poses keep wrists below 60 degrees of bend",
+      "pass": true
+    },
+    {
+      "name": "ar keeps both grip contacts during ADS",
+      "pass": true
+    },
+    {
+      "name": "sg keeps both grip contacts during ADS",
+      "pass": true
+    },
+    {
+      "name": "hip and ADS sleeve cuffs retain their cross-section",
+      "pass": true
+    },
+    {
+      "name": "sleeve seam stays closed in every captured pose",
+      "pass": true
+    },
+    {
+      "name": "both palms meet a real grip surface on all three weapons",
+      "pass": true
+    },
+    {
+      "name": "ar magazine leaves well and returns",
+      "pass": true
+    },
+    {
+      "name": "sniper magazine leaves well and returns",
+      "pass": true
+    },
+    {
+      "name": "reflex optic centre has an unobstructed sight line",
+      "pass": true
+    },
+    {
+      "name": "30/144 Hz pose has no accumulated drift",
+      "pass": true
+    }
+  ],
+  "shots": 18,
+  "movies": 3
+}
